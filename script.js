@@ -95,6 +95,10 @@ document.querySelectorAll('.tab').forEach(tab => {
   });
 });
 renderPrograms('ug');
+document.querySelectorAll('#programGrid .program-card').forEach((el, i) => {
+  el.dataset.aos = ['fade-up','zoom-in','fade-up'][i % 3];
+  el.classList.add('aos-animate');
+});
 
 /* Recruiter marquee */
 const track = document.getElementById('marqueeTrack');
@@ -188,11 +192,20 @@ faqs.forEach(([q, a]) => {
   faqList.appendChild(item);
 });
 
-/* Scroll reveal */
+/* Scroll reveal + AOS-style animations (same as reference: fade-up/right/left, zoom-in, flip-up) */
+const aosVariants = ['fade-up', 'zoom-in', 'fade-right', 'fade-left', 'zoom-in-up', 'flip-up'];
+document.querySelectorAll(
+  '.program-card, .institute-card, .campus-card, .news-card, .p-card, .accred-grid > div, .about-points > div, .happening-list article'
+).forEach((el, i) => { if (!el.dataset.aos) el.dataset.aos = aosVariants[i % aosVariants.length]; });
+document.querySelectorAll('.section-head').forEach(el => { el.dataset.aos = 'fade-up'; });
 const revealIO = new IntersectionObserver(entries => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealIO.unobserve(e.target); } });
-}, { threshold: .12 });
-document.querySelectorAll('.reveal').forEach(el => revealIO.observe(el));
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('visible', 'aos-animate');
+    revealIO.unobserve(e.target);
+  });
+}, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal, [data-aos]').forEach(el => revealIO.observe(el));
 
 /* Enquiry form */
 document.getElementById('enquiryForm').addEventListener('submit', e => {
