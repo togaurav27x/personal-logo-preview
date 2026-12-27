@@ -97,12 +97,29 @@ document.querySelectorAll('.tab').forEach(tab => {
 renderPrograms('ug');
 
 /* Recruiter marquee */
-const recruiters = ['Amazon','Microsoft','Google','TCS','Infosys','Wipro','Capgemini','Accenture',
-  'Cvent','Hexaware','HCLTech','Cognizant','Deloitte','Adobe','Salesforce','Tech Mahindra'];
 const track = document.getElementById('marqueeTrack');
-[...recruiters, ...recruiters].forEach(name => {
-  const s = document.createElement('span'); s.textContent = name; track.appendChild(s);
+const logoFiles = Array.from({length: 12}, (_, i) => `assets/logos/plcment-${i + 1}.webp`);
+[...logoFiles, ...logoFiles].forEach(src => {
+  const img = document.createElement('img');
+  img.src = src; img.alt = 'Recruiter logo'; img.loading = 'lazy';
+  track.appendChild(img);
 });
+
+/* Notice board */
+const notices = [
+  ['Examination', 'First Sessional Examination Schedule for BCA & MCA 1st Semester (2026-27)'],
+  ['Examination', 'Second Sessional Examination Schedule for B.Tech 7th Semester (2026-27)'],
+  ['Results', 'Declaration of Result of Odd/Even Semester COP Exam'],
+  ['Admissions', 'Admissions Open 2026 — Apply Online'],
+  ['Scholarship', 'Post-Matric Scholarship Notice'],
+  ['Sports', 'Registration Open for AKTU Zonal Sports Trials'],
+  ['Notice', 'Mandatory Institute Identity Card'],
+  ['Convocation', 'Convocation 2025 — Registration & Schedule'],
+  ['Training', 'Trainings for 2026 Passing Out Students'],
+  ['Admissions', 'Counselling 2026 — Admission Help Desk'],
+];
+document.getElementById('noticeList').innerHTML =
+  notices.map(([tag, text]) => `<li><span>${text}</span><small>${tag}</small></li>`).join('');
 
 /* Student stories carousel */
 const stories = [
