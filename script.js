@@ -1,0 +1,149 @@
+// NIET Greater Noida — site interactions
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Mobile menu */
+const menuBtn = document.getElementById('menuBtn');
+const nav = document.getElementById('nav');
+menuBtn.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.textContent = open ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  nav.classList.remove('open'); menuBtn.textContent = '☰';
+}));
+
+/* Hero slider */
+const slides = [...document.querySelectorAll('.hero-slide')];
+const dotsWrap = document.getElementById('heroDots');
+let current = 0, timer;
+slides.forEach((_, i) => {
+  const d = document.createElement('button');
+  d.setAttribute('aria-label', 'Slide ' + (i + 1));
+  d.addEventListener('click', () => { show(i); restart(); });
+  dotsWrap.appendChild(d);
+});
+const dots = [...dotsWrap.children];
+function show(i) {
+  current = (i + slides.length) % slides.length;
+  slides.forEach((s, j) => s.classList.toggle('active', j === current));
+  dots.forEach((d, j) => d.classList.toggle('active', j === current));
+}
+function restart() { clearInterval(timer); timer = setInterval(() => show(current + 1), 5000); }
+show(0); restart();
+
+/* Animated counters */
+const counterIO = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, target = +el.dataset.target, t0 = performance.now();
+    (function tick(t) {
+      const p = Math.min((t - t0) / 1600, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('en-IN');
+      if (p < 1) requestAnimationFrame(tick);
+    })(t0);
+    counterIO.unobserve(el);
+  });
+}, { threshold: .5 });
+document.querySelectorAll('.counter').forEach(el => counterIO.observe(el));
+
+/* Recruiter marquee */
+const recruiters = ['Amazon','Microsoft','Google','TCS','Infosys','Wipro','Capgemini','Accenture',
+  'Cvent','Hexaware','HCLTech','Cognizant','Deloitte','Adobe','Salesforce','Tech Mahindra'];
+const track = document.getElementById('marqueeTrack');
+[...recruiters, ...recruiters].forEach(name => {
+  const s = document.createElement('span'); s.textContent = name; track.appendChild(s);
+});
+
+/* Student stories carousel */
+const stories = [
+  { quote: 'The placement cell gave us numerous opportunities and helped us prepare at every step — from DSA training to mock interviews. Faculty and infrastructure made the journey smooth.',
+    name: 'Placement Achiever', role: 'B.Tech, Computer Science' },
+  { quote: 'My four years here were full of learning and grooming. The teachers and the training & placement department supported me throughout, and I am grateful for the lifelong connections I made.',
+    name: 'Alumni Voice', role: 'B.Tech, Electronics & Communication' },
+  { quote: 'Studying here was a wonderful experience. The environment helped me grow academically and personally, and the placement training prepared me for real interviews.',
+    name: 'Management Graduate', role: 'MBA' },
+  { quote: 'The structured placement process — skill development, industry interaction and mentorship — prepared me well for the job market and my first role.',
+    name: 'Recent Graduate', role: 'B.Tech, Information Technology' },
+  { quote: 'Being a student here, I never doubted my placement. The department worked hard to ensure every student gets placed in a reputed organisation.',
+    name: 'Campus Placed', role: 'MCA' },
+];
+const card = document.getElementById('testimonialCard');
+const storyDots = document.getElementById('storyDots');
+let storyIdx = 0, storyTimer;
+stories.forEach((_, i) => {
+  const d = document.createElement('button');
+  d.setAttribute('aria-label', 'Story ' + (i + 1));
+  d.addEventListener('click', () => { showStory(i); restartStory(); });
+  storyDots.appendChild(d);
+});
+function showStory(i) {
+  storyIdx = (i + stories.length) % stories.length;
+  const s = stories[storyIdx];
+  card.innerHTML = `<p class="quote">“${s.quote}”</p>
+    <div class="who"><strong>${s.name}</strong><small>${s.role}</small></div>`;
+  [...storyDots.children].forEach((d, j) => d.classList.toggle('active', j === storyIdx));
+}
+function restartStory() { clearInterval(storyTimer); storyTimer = setInterval(() => showStory(storyIdx + 1), 6000); }
+document.getElementById('prevStory').addEventListener('click', () => { showStory(storyIdx - 1); restartStory(); });
+document.getElementById('nextStory').addEventListener('click', () => { showStory(storyIdx + 1); restartStory(); });
+showStory(0); restartStory();
+
+/* FAQ accordion */
+const faqs = [
+  ['Why should students choose NIET Greater Noida?',
+   'NIET offers strong placements, modern labs, global exposure, innovation-driven learning and industry-focused programs for future-ready careers.'],
+  ['Which courses are available at NIET Greater Noida?',
+   'B.Tech, MBA, MCA, BBA, BCA, Pharmacy, Biotechnology, Cyber Security and integrated programs with practical learning.'],
+  ['Does NIET provide placement opportunities?',
+   'Yes — placement training, internships, industry interaction and recruitment opportunities with leading companies across sectors.'],
+  ['Is NIET affiliated with AKTU?',
+   'Yes, NIET Greater Noida is affiliated with AKTU and follows the official counselling and admission process for various programs.'],
+  ["What makes NIET's learning approach unique?",
+   'Practical learning, innovation labs, industry projects, skill development and mentorship that prepare students for careers.'],
+];
+const faqList = document.getElementById('faqList');
+faqs.forEach(([q, a]) => {
+  const item = document.createElement('div');
+  item.className = 'faq-item';
+  item.innerHTML = `<button class="faq-q">${q}<span>+</span></button>
+    <div class="faq-a"><p>${a}</p></div>`;
+  item.querySelector('.faq-q').addEventListener('click', () => {
+    const open = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if (!open) {
+      item.classList.add('open');
+      const body = item.querySelector('.faq-a');
+      body.style.maxHeight = body.scrollHeight + 'px';
+    }
+  });
+  faqList.appendChild(item);
+});
+
+/* Scroll reveal */
+const revealIO = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealIO.unobserve(e.target); } });
+}, { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => revealIO.observe(el));
+
+/* Enquiry form */
+document.getElementById('enquiryForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const form = e.target, msg = document.getElementById('formMsg');
+  const name = form.name.value.trim(), email = form.email.value.trim(),
+        phone = form.phone.value.replace(/\D/g, ''), program = form.program.value;
+  if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || phone.length < 10 || !program) {
+    msg.textContent = 'Please fill your name, a valid email, 10-digit phone and program.';
+    msg.className = 'form-msg err'; return;
+  }
+  msg.textContent = `Thank you, ${name.split(' ')[0]}! Your enquiry for ${program} has been recorded. The admissions team will contact you soon.`;
+  msg.className = 'form-msg ok';
+  form.reset();
+});
+
+/* Back to top */
+const toTop = document.getElementById('toTop');
+addEventListener('scroll', () => toTop.classList.toggle('show', scrollY > 600));
+toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
