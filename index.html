@@ -4,27 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NIET Greater Noida | Noida Institute of Engineering and Technology</title>
-<meta name="description" content="NIET Greater Noida — autonomous institute for engineering, management, pharmacy and computer applications. Explore programs, placements, campus life and admissions.">
+<meta name="description" content="NIET Greater Noida — autonomous institute for engineering, management, pharmacy and computer applications. Programs, placements, campus life and admissions 2026.">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- Top bar -->
+<!-- Top utility bar -->
 <div class="topbar">
   <div class="container topbar-inner">
-    <div class="topbar-left">
-      <a href="mailto:admission@niet.co.in">✉ admission@niet.co.in</a>
-      <a href="tel:+918010500700">☎ +91-8010-500-700</a>
-    </div>
-    <div class="topbar-right">
+    <div class="topbar-links">
       <a href="#admissions">Admission Help</a>
-      <a href="#programs">Programs</a>
-      <a href="#placements">Placements</a>
-      <a href="#contact">Contact</a>
+      <a href="#news">Notifications</a>
+      <a href="#placements">Placement Records</a>
+      <a href="#faq">FAQs</a>
+    </div>
+    <div class="topbar-contact">
+      <a href="mailto:admission@niet.co.in">admission@niet.co.in</a>
+      <a href="tel:+918010500700">+91-8010-500-700</a>
     </div>
   </div>
 </div>
@@ -35,24 +35,49 @@
     <a class="brand" href="#home" aria-label="NIET home">
       <img src="assets/logo.png" alt="NIET logo">
       <span class="brand-text">
-        <strong>NIET</strong>
-        <small>Noida Institute of Engineering<br>and Technology, Greater Noida</small>
+        <strong>NOIDA INSTITUTE OF ENGINEERING<br>AND TECHNOLOGY</strong>
+        <small>Greater Noida, Uttar Pradesh · Autonomous Institute</small>
       </span>
     </a>
-    <nav class="nav" id="nav">
-      <a href="#about">About</a>
-      <a href="#programs">Programs</a>
-      <a href="#placements">Placements</a>
-      <a href="#campus">Campus Life</a>
-      <a href="#news">Notifications</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <div class="header-actions">
-      <a class="btn btn-primary" href="#admissions">Apply Online 2026</a>
+    <div class="header-cta">
+      <div class="helpline"><small>Admission Helpline</small><a href="tel:+918010500700">8010-500-700</a></div>
+      <a class="btn btn-red" href="#admissions">Apply Online 2026</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
   </div>
+  <nav class="mainnav" id="nav">
+    <div class="container nav-inner">
+      <div class="nav-item has-drop"><a href="#about">About NIET</a>
+        <div class="dropdown"><a href="#about">Overview</a><a href="#about">Management</a><a href="#awards">Awards &amp; Accolades</a><a href="#campus">Student's Life</a></div>
+      </div>
+      <div class="nav-item has-drop"><a href="#programs">Programs</a>
+        <div class="dropdown"><a href="#programs">UG Programs</a><a href="#programs">PG Programs</a><a href="#programs">Diploma Programs</a><a href="#admissions">Admission Form</a></div>
+      </div>
+      <div class="nav-item has-drop"><a href="#admissions">Admissions</a>
+        <div class="dropdown"><a href="#admissions">Eligibility &amp; Process</a><a href="#admissions">Direct Admission</a><a href="#faq">FAQs</a><a href="#news">Counselling 2026</a></div>
+      </div>
+      <div class="nav-item"><a href="#campus">Academics</a></div>
+      <div class="nav-item"><a href="#campus">Infrastructure</a></div>
+      <div class="nav-item"><a href="#labs">Innovation Labs</a></div>
+      <div class="nav-item has-drop"><a href="#placements">Placement</a>
+        <div class="dropdown"><a href="#placements">Overview</a><a href="#placements">Placement Records</a><a href="#stories">Student Stories</a></div>
+      </div>
+      <div class="nav-item"><a href="#contact">Contact</a></div>
+    </div>
+  </nav>
 </header>
+
+<!-- Notice ticker -->
+<div class="ticker">
+  <div class="container ticker-inner">
+    <span class="ticker-label">Latest</span>
+    <div class="ticker-track" id="tickerTrack">
+      <span>Admissions Open 2026 — B.Tech, MBA, MCA, BBA, BCA &amp; Pharmacy</span>
+      <span>3100+ Placements · Highest Package ₹44 LPA · Average ₹6.00 LPA</span>
+      <span>Counselling 2026 — talk to the admission help desk at 8010-500-700</span>
+    </div>
+  </div>
+</div>
 
 <!-- Hero -->
 <section class="hero" id="home">
@@ -62,78 +87,153 @@
     <div class="hero-slide" style="background-image:url('assets/stayfit-one.webp')"></div>
   </div>
   <div class="hero-overlay"></div>
-  <div class="container hero-content">
-    <p class="eyebrow reveal">Autonomous Institute · Greater Noida, Uttar Pradesh</p>
-    <h1 class="reveal">Take charge of<br>your <span>passion</span></h1>
-    <p class="hero-sub reveal">Industry-focused programs in engineering, management, pharmacy and computer applications — built around practical learning, innovation labs and placements that step out to win.</p>
-    <div class="hero-cta reveal">
-      <a class="btn btn-primary btn-lg" href="#admissions">Apply Now</a>
-      <a class="btn btn-outline btn-lg" href="#programs">Explore Programs</a>
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <p class="hero-kicker reveal">Admissions Open 2026–27</p>
+      <h1 class="reveal">Take charge of<br>your <em>passion</em></h1>
+      <p class="hero-sub reveal">One of the premier engineering and management institutes of the National Capital Region — value-driven education of global dimensions, in the heart of Greater Noida.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-red btn-lg" href="#admissions">Apply Now</a>
+        <a class="btn btn-ghost btn-lg" href="#programs">Explore Programs</a>
+      </div>
+      <div class="hero-badges reveal">
+        <span>Autonomous Institute</span><span>AKTU Affiliated</span><span>23-Acre Green Campus</span>
+      </div>
     </div>
-    <div class="hero-stats reveal">
-      <div><strong><span class="counter" data-target="3100">0</span>+</strong><small>Placements</small></div>
-      <div><strong>₹<span class="counter" data-target="44">0</span> LPA</strong><small>Highest Package</small></div>
-      <div><strong><span class="counter" data-target="23">0</span> acres</strong><small>Green Campus</small></div>
-      <div><strong>₹6.00 LPA</strong><small>Average Package</small></div>
-    </div>
+    <form class="hero-form reveal" id="enquiryForm" novalidate>
+      <h3>Admission Enquiry 2026</h3>
+      <p>Fill the form and our counsellors will call you back.</p>
+      <label>Full Name<input type="text" name="name" placeholder="Enter your name" required></label>
+      <label>Email Address<input type="email" name="email" placeholder="Enter your email" required></label>
+      <label>Mobile Number<input type="tel" name="phone" placeholder="Enter 10-digit mobile" required></label>
+      <label>Program Interested In
+        <select name="program" required>
+          <option value="">Select program</option>
+          <option>B.Tech</option><option>M.Tech</option><option>MBA</option>
+          <option>MCA</option><option>BBA</option><option>BCA</option>
+          <option>Pharmacy</option><option>Biotechnology</option>
+        </select>
+      </label>
+      <button class="btn btn-red btn-block" type="submit">Submit Enquiry</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
   </div>
   <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<!-- Stats band -->
+<section class="stats-band">
+  <div class="container stats-grid">
+    <div class="reveal"><strong><span class="counter" data-target="3100">0</span>+</strong><small>Placements</small></div>
+    <div class="reveal"><strong>₹<span class="counter" data-target="44">0</span> LPA</strong><small>Highest National Package</small></div>
+    <div class="reveal"><strong>₹6.00 LPA</strong><small>Average Package</small></div>
+    <div class="reveal"><strong><span class="counter" data-target="23">0</span> Acres</strong><small>Lush Green Campus</small></div>
+  </div>
 </section>
 
 <!-- Programs -->
 <section class="section" id="programs">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow dark">Our Programs</p>
-      <h2>Programs designed for<br>future-ready careers</h2>
-      <p>From core engineering to AI, cyber security and management — choose a path that matches your ambition, with hands-on labs and mentorship at every step.</p>
+      <p class="kicker">Our Programs</p>
+      <h2>Programs that build careers</h2>
+      <p>Undergraduate, postgraduate and diploma programs across engineering, management, pharmacy and computer applications — designed with industry, delivered through practice.</p>
     </div>
-    <div class="program-grid">
-      <article class="program-card reveal"><div class="program-icon">💻</div><h3>B.Tech</h3><p>CSE, AI &amp; ML, Data Science, Cyber Security, ECE, Mechanical and more — with industry labs and live projects.</p><a href="#admissions">Apply →</a></article>
-      <article class="program-card reveal"><div class="program-icon">📊</div><h3>MBA</h3><p>Marketing, Finance, HR and Business Analytics with corporate exposure and global immersion opportunities.</p><a href="#admissions">Apply →</a></article>
-      <article class="program-card reveal"><div class="program-icon">🧑‍💻</div><h3>MCA &amp; BCA</h3><p>Computer applications with full-stack development, cloud and placement training built into the curriculum.</p><a href="#admissions">Apply →</a></article>
-      <article class="program-card reveal"><div class="program-icon">💊</div><h3>Pharmacy</h3><p>B.Pharm and D.Pharm programs with modern laboratories and research-driven learning.</p><a href="#admissions">Apply →</a></article>
-      <article class="program-card reveal"><div class="program-icon">🧬</div><h3>Biotechnology</h3><p>B.Tech Biotechnology blending life sciences with engineering, research and industry internships.</p><a href="#admissions">Apply →</a></article>
-      <article class="program-card reveal"><div class="program-icon">💼</div><h3>BBA &amp; Integrated</h3><p>BBA and integrated programs that build leadership, communication and entrepreneurial skills early.</p><a href="#admissions">Apply →</a></article>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab active" data-tab="ug">UG Programs</button>
+      <button class="tab" data-tab="pg">PG Programs</button>
+      <button class="tab" data-tab="diploma">Diploma</button>
     </div>
+    <div class="program-grid" id="programGrid"></div>
   </div>
 </section>
 
 <!-- Placements -->
 <section class="section section-dark" id="placements">
-  <div class="container">
-    <div class="split">
-      <div class="reveal">
-        <p class="eyebrow">Our Placement</p>
-        <h2>Step out to win</h2>
-        <p>Successful placements are at the heart of what NIET Greater Noida delivers — 3100+ placements with an average package of ₹6.00 LPA, a highest national package of ₹44.00 LPA, and international placements including Dubai.</p>
-        <ul class="check-list">
-          <li>Dedicated training &amp; placement cell</li>
-          <li>DSA, aptitude and soft-skills training</li>
-          <li>Mock interviews and resume building</li>
-          <li>Industry interaction and internship support</li>
-        </ul>
-        <a class="btn btn-primary" href="#admissions">Start Your Journey</a>
-      </div>
-      <div class="placement-stats reveal">
-        <div class="stat-card"><strong><span class="counter" data-target="3100">0</span>+</strong><small>Placements</small></div>
-        <div class="stat-card"><strong>₹44 LPA</strong><small>Highest National Package</small></div>
-        <div class="stat-card"><strong>₹6.00 LPA</strong><small>Average Package</small></div>
-        <div class="stat-card"><strong>Global</strong><small>International Placements</small></div>
-      </div>
+  <div class="container split">
+    <div class="reveal">
+      <p class="kicker light">Our Placement</p>
+      <h2>Step out to win</h2>
+      <p>Successful placements are at the heart of what NIET Greater Noida delivers. With 3100+ placements, an average package of ₹6.00 LPA, a highest national package of ₹44.00 LPA and international placements including Dubai, our students step into careers with confidence.</p>
+      <ul class="check-list">
+        <li>Dedicated Training &amp; Placement Cell</li>
+        <li>DSA, aptitude &amp; soft-skills training</li>
+        <li>Mock interviews and resume building</li>
+        <li>Internships and industry interaction</li>
+      </ul>
+      <a class="btn btn-red" href="#admissions">Begin Your Journey</a>
+    </div>
+    <div class="placement-cards reveal">
+      <div class="p-card"><strong>3100+</strong><small>Placements</small></div>
+      <div class="p-card"><strong>₹44 LPA</strong><small>Highest Package</small></div>
+      <div class="p-card"><strong>₹6.00 LPA</strong><small>Average Package</small></div>
+      <div class="p-card"><strong>Dubai</strong><small>International Placement</small></div>
     </div>
   </div>
-  <div class="marquee" aria-label="Recruiters">
-    <div class="marquee-track" id="marqueeTrack"></div>
+  <div class="container">
+    <p class="recruiters-title">Our students work at</p>
+    <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
   </div>
 </section>
 
-<!-- Testimonials -->
-<section class="section" id="stories">
+<!-- About + awards -->
+<section class="section" id="about">
+  <div class="container split">
+    <div class="reveal">
+      <p class="kicker">About NIET</p>
+      <h2>Rank higher in ambitions</h2>
+      <p>NIET is one of the premier engineering and management institutes of India's National Capital Region. It was established by eminent visionaries of the City Educational &amp; Social Welfare Society, Meerut, with a vision to provide value-driven education of global dimensions.</p>
+      <p>We've received several awards &amp; accolades over the years — for academics, innovation, placements and campus sustainability.</p>
+      <div class="about-points" id="awards">
+        <div><strong>Autonomous</strong><small>Industry-aligned curriculum</small></div>
+        <div><strong>Global</strong><small>International university tie-ups</small></div>
+        <div><strong>Research</strong><small>Innovation labs &amp; projects</small></div>
+      </div>
+    </div>
+    <div class="feature-stack">
+      <article class="feature-card reveal">
+        <img src="assets/entrepreneurial-cell.webp" alt="Entrepreneurial Cell" loading="lazy">
+        <div><h3>Entrepreneurial Cell</h3><p>A student-run initiative creating awareness about entrepreneurship through workshops, speaker sessions and startup events.</p><a href="#labs">Explore →</a></div>
+      </article>
+      <article class="feature-card reveal">
+        <img src="assets/stayfit-two.webp" alt="Go Global" loading="lazy">
+        <div><h3>Go Global</h3><p>Connect with top universities across the globe through international alliances and twinning programs.</p><a href="#programs">Explore →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Innovation labs strip -->
+<section class="labs-strip" id="labs">
+  <div class="container labs-inner reveal">
+    <div><p class="kicker light">Innovation Labs</p><h2>Learn by building</h2>
+    <p>Centres of excellence, industry labs and project-based learning — from AI and cyber security to VLSI and automotive mechatronics.</p></div>
+    <a class="btn btn-white" href="#admissions">Visit Campus</a>
+  </div>
+</section>
+
+<!-- Campus -->
+<section class="section" id="campus">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow dark">Student Stories</p>
+      <p class="kicker">Infrastructure</p>
       <h2>Experience life at NIET</h2>
+      <p>Leafy spaces for study, sports and social interaction — supported by modern academic, hostel and health facilities.</p>
+    </div>
+    <div class="campus-grid">
+      <article class="campus-card reveal"><img src="assets/home_course1.jpg" alt="Academic facilities" loading="lazy"><div><h3>Academic Facilities</h3><p>Smart classrooms, computing labs and technology-enabled teaching that enhances every concept.</p></div></article>
+      <article class="campus-card reveal"><img src="assets/stayfit-one.webp" alt="Sports and health facilities" loading="lazy"><div><h3>Sports &amp; Health</h3><p>Stay fit with sports facilities, a state-of-the-art medical room and wellness support on campus.</p></div></article>
+      <article class="campus-card reveal"><img src="assets/entrepreneurial-cell.webp" alt="Campus facilities" loading="lazy"><div><h3>Campus Facilities</h3><p>Hostel, transport, library and student societies that make campus living independence-building.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Stories -->
+<section class="section section-grey" id="stories">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Student Stories</p>
+      <h2>What our students say</h2>
     </div>
     <div class="testimonial-wrap reveal">
       <button class="carousel-btn" id="prevStory" aria-label="Previous story">‹</button>
@@ -144,105 +244,40 @@
   </div>
 </section>
 
-<!-- About / E-Cell / Global -->
-<section class="section section-light" id="about">
-  <div class="container">
-    <div class="split">
-      <div class="reveal">
-        <p class="eyebrow dark">About NIET</p>
-        <h2>Rank higher in ambitions</h2>
-        <p>NIET is one of the premier engineering and management institutes of India's National Capital Region. Established with a vision to provide value-driven education of global dimensions, the institute combines academic excellence with innovation, research and industry connect.</p>
-        <div class="about-points">
-          <div><strong>23 acres</strong><small>of lush green campus</small></div>
-          <div><strong>Autonomous</strong><small>industry-aligned curriculum</small></div>
-          <div><strong>AKTU</strong><small>affiliated programs</small></div>
-        </div>
-      </div>
-      <div class="feature-stack">
-        <article class="feature-card reveal">
-          <img src="assets/entrepreneurial-cell.webp" alt="Entrepreneurial Cell at NIET" loading="lazy">
-          <div><h3>Entrepreneurial Cell</h3><p>A student-run initiative creating awareness about entrepreneurship through workshops, speaker sessions and startup events.</p></div>
-        </article>
-        <article class="feature-card reveal">
-          <img src="assets/stayfit-two.webp" alt="Campus life at NIET" loading="lazy">
-          <div><h3>Go Global</h3><p>Connect with top universities across the globe through international tie-ups, exchange exposure and global career pathways.</p></div>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Campus -->
-<section class="section" id="campus">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow dark">Infrastructure</p>
-      <h2>A campus built for<br>learning and living</h2>
-    </div>
-    <div class="campus-grid">
-      <article class="campus-card reveal"><img src="assets/stayfit-one.webp" alt="Sports and fitness facilities" loading="lazy"><div><h3>Stay Fit</h3><p>Sports, fitness and health facilities that keep students active, balanced and competition-ready.</p></div></article>
-      <article class="campus-card reveal"><img src="assets/home_course1.jpg" alt="Academic facilities" loading="lazy"><div><h3>Academic Facilities</h3><p>Smart classrooms with projectors, computing labs and technology-enabled teaching for deeper learning.</p></div></article>
-      <article class="campus-card reveal"><img src="assets/entrepreneurial-cell.webp" alt="Campus facilities" loading="lazy"><div><h3>Campus Facilities</h3><p>Leafy spaces for study, sports and social interaction — with hostel, transport and library support.</p></div></article>
-    </div>
-  </div>
-</section>
-
 <!-- News -->
-<section class="section section-light" id="news">
+<section class="section" id="news">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow dark">Notifications</p>
+      <p class="kicker">Notifications</p>
       <h2>What's happening</h2>
     </div>
     <div class="news-grid">
-      <article class="news-card reveal"><span class="news-tag">Admissions</span><h3>Admissions Open 2026</h3><p>Applications are open for B.Tech, MBA, MCA, BBA, BCA and Pharmacy programs. Apply online and talk to the admission help desk.</p><a href="#admissions">Apply Online →</a></article>
-      <article class="news-card reveal"><span class="news-tag">Placements</span><h3>3100+ Placements</h3><p>Another strong placement season with leading companies across technology, consulting, core engineering and management.</p><a href="#placements">See Placements →</a></article>
-      <article class="news-card reveal"><span class="news-tag">Campus</span><h3>Innovation &amp; E-Cell Events</h3><p>Workshops, hackathons and speaker sessions run through the year to build founders and problem-solvers.</p><a href="#about">Explore Campus →</a></article>
+      <article class="news-card reveal"><span class="news-date">Admissions</span><h3>Admissions Open 2026</h3><p>Applications are open for B.Tech, MBA, MCA, BBA, BCA and Pharmacy. Apply online or visit the campus help desk.</p><a href="#admissions">Apply Online →</a></article>
+      <article class="news-card reveal"><span class="news-date">Placements</span><h3>3100+ Placements</h3><p>Another strong placement season across technology, consulting, core engineering and management roles.</p><a href="#placements">Placement Records →</a></article>
+      <article class="news-card reveal"><span class="news-date">Campus</span><h3>Innovation &amp; E-Cell Events</h3><p>Workshops, hackathons and speaker sessions through the year to build founders and problem-solvers.</p><a href="#labs">Explore Labs →</a></article>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="section" id="faq">
+<section class="section section-grey" id="faq">
   <div class="container narrow">
     <div class="section-head reveal">
-      <p class="eyebrow dark">FAQ</p>
+      <p class="kicker">FAQs</p>
       <h2>Frequently asked questions</h2>
     </div>
     <div class="faq-list" id="faqList"></div>
   </div>
 </section>
 
-<!-- Admissions -->
-<section class="section section-dark" id="admissions">
-  <div class="container split">
-    <div class="reveal">
-      <p class="eyebrow">Admission Help</p>
-      <h2>Apply online for 2026</h2>
-      <p>Fill the enquiry form and the admissions team will get back to you. You can also reach us directly:</p>
-      <ul class="contact-list">
-        <li>✉ <a href="mailto:admission@niet.co.in">admission@niet.co.in</a></li>
-        <li>☎ <a href="tel:+918010500700">+91-8010-500-700</a></li>
-        <li>📍 NIET, 19, Knowledge Park-II, Institutional Area, Greater Noida (UP) – 201306</li>
-      </ul>
+<!-- Admissions CTA -->
+<section class="cta-band" id="admissions">
+  <div class="container cta-inner reveal">
+    <div>
+      <h2>Admission Help — Apply Online 2026</h2>
+      <p>admission@niet.co.in · +91-8010-500-700 · NIET, 19, Knowledge Park-II, Greater Noida (UP) – 201306</p>
     </div>
-    <form class="enquiry-form reveal" id="enquiryForm" novalidate>
-      <h3>Admission Enquiry</h3>
-      <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
-      <label>Email<input type="email" name="email" placeholder="you@example.com" required></label>
-      <label>Phone<input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required></label>
-      <label>Program Interested In
-        <select name="program" required>
-          <option value="">Select a program</option>
-          <option>B.Tech</option><option>MBA</option><option>MCA</option>
-          <option>BBA</option><option>BCA</option><option>Pharmacy</option>
-          <option>Biotechnology</option>
-        </select>
-      </label>
-      <label>Message<textarea name="message" rows="3" placeholder="Anything you'd like to ask?"></textarea></label>
-      <button class="btn btn-primary btn-lg" type="submit">Submit Enquiry</button>
-      <p class="form-msg" id="formMsg" role="status"></p>
-    </form>
+    <a class="btn btn-white btn-lg" href="#home">Fill Enquiry Form</a>
   </div>
 </section>
 
@@ -256,28 +291,15 @@
       </a>
       <p>Noida Institute of Engineering and Technology — autonomous institute for engineering, management, pharmacy and computer applications.</p>
     </div>
-    <div>
-      <h4>Quick Links</h4>
-      <a href="#about">About</a><a href="#programs">Programs</a>
-      <a href="#placements">Placements</a><a href="#campus">Campus Life</a>
-      <a href="#admissions">Admissions</a>
-    </div>
-    <div>
-      <h4>Programs</h4>
-      <a href="#programs">B.Tech</a><a href="#programs">MBA</a>
-      <a href="#programs">MCA</a><a href="#programs">Pharmacy</a>
-      <a href="#programs">Biotechnology</a>
-    </div>
-    <div>
-      <h4>Contact</h4>
+    <div><h4>About NIET</h4><a href="#about">Overview</a><a href="#awards">Awards &amp; Accolades</a><a href="#campus">Student's Life</a><a href="#labs">Innovation Labs</a></div>
+    <div><h4>Programs</h4><a href="#programs">UG Programs</a><a href="#programs">PG Programs</a><a href="#programs">Diploma Programs</a><a href="#admissions">Admissions</a></div>
+    <div><h4>Contact Us</h4>
       <p>NIET, 19, Knowledge Park-II,<br>Institutional Area, Greater Noida<br>(UP) – 201306</p>
       <a href="tel:+918448384611">+91-844 838 4611</a>
       <a href="mailto:enquiry@niet.co.in">enquiry@niet.co.in</a>
     </div>
   </div>
-  <div class="footer-bottom">
-    <div class="container">© <span id="year"></span> NIET Greater Noida. Personal project preview by Gaurav Singh.</div>
-  </div>
+  <div class="footer-bottom"><div class="container">© <span id="year"></span> NIET Greater Noida · Personal project preview by Gaurav Singh</div></div>
 </footer>
 
 <button class="to-top" id="toTop" aria-label="Back to top">↑</button>

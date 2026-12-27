@@ -1,7 +1,7 @@
 // NIET Greater Noida — site interactions
 document.getElementById('year').textContent = new Date().getFullYear();
 
-/* Mobile menu */
+/* Mobile menu + dropdowns */
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('nav');
 menuBtn.addEventListener('click', () => {
@@ -9,9 +9,15 @@ menuBtn.addEventListener('click', () => {
   menuBtn.setAttribute('aria-expanded', open);
   menuBtn.textContent = open ? '✕' : '☰';
 });
-nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-  nav.classList.remove('open'); menuBtn.textContent = '☰';
-}));
+document.querySelectorAll('.has-drop > a').forEach(a => {
+  a.addEventListener('click', e => {
+    if (innerWidth <= 820) { e.preventDefault(); a.parentElement.classList.toggle('open'); }
+  });
+});
+
+/* Notice ticker (duplicate for seamless loop) */
+const ticker = document.getElementById('tickerTrack');
+ticker.innerHTML += ticker.innerHTML;
 
 /* Hero slider */
 const slides = [...document.querySelectorAll('.hero-slide')];
@@ -46,6 +52,49 @@ const counterIO = new IntersectionObserver(entries => {
   });
 }, { threshold: .5 });
 document.querySelectorAll('.counter').forEach(el => counterIO.observe(el));
+
+/* Programs tabs */
+const programs = {
+  ug: [
+    ['B.Tech — Computer Science & Engineering', 'Core CSE with AI, cloud, full-stack and industry labs from semester one.'],
+    ['B.Tech — CSE (AI & Machine Learning)', 'Machine learning, deep learning, data engineering and intelligent systems.'],
+    ['B.Tech — CSE (Data Science)', 'Statistics, big data, visualisation and analytics for data-driven careers.'],
+    ['B.Tech — CSE (Cyber Security)', 'Network security, ethical hacking, forensics and secure systems design.'],
+    ['B.Tech — Electronics & Communication', 'VLSI, embedded systems, IoT and communication technologies.'],
+    ['B.Tech — Mechanical / Biotechnology', 'Core engineering and life-science programs with research and industry projects.'],
+    ['BCA — Computer Applications', 'Programming, web development and placement training built into the degree.'],
+    ['BBA — Business Administration', 'Marketing, finance and entrepreneurship foundations for future managers.'],
+    ['B.Pharm — Pharmacy', 'Pharmaceutical sciences with modern laboratories and research exposure.'],
+  ],
+  pg: [
+    ['M.Tech — Computer Science & Engineering', 'Advanced computing, research methodology and specialisation electives.'],
+    ['M.Tech — Artificial Intelligence', 'Deep learning, NLP, computer vision and AI product engineering.'],
+    ['M.Tech — VLSI Design', 'Chip design, verification and semiconductor industry readiness.'],
+    ['MBA — Master of Business Administration', 'Marketing, Finance, HR and Business Analytics with corporate immersion.'],
+    ['MBA — Innovation & Entrepreneurship', 'Venture development, startup incubation and founder-focused learning.'],
+    ['MCA — Computer Applications', 'Advanced software development, cloud and data technologies.'],
+  ],
+  diploma: [
+    ['Advanced Diploma in Automotive Mechatronics (ADAM)', 'Industry-designed diploma for automotive electronics and mechatronics careers.'],
+    ['D.Pharm — Pharmacy', 'Diploma in pharmacy with practical training and hospital exposure.'],
+    ['Minor Degree in AI & ML', 'Add AI/ML specialisation alongside your core engineering degree.'],
+  ],
+};
+const grid = document.getElementById('programGrid');
+function renderPrograms(key) {
+  grid.innerHTML = programs[key].map(([title, desc]) => `
+    <article class="program-card">
+      <h3>${title}</h3><p>${desc}</p><a href="#admissions">Apply Now →</a>
+    </article>`).join('');
+}
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    renderPrograms(tab.dataset.tab);
+  });
+});
+renderPrograms('ug');
 
 /* Recruiter marquee */
 const recruiters = ['Amazon','Microsoft','Google','TCS','Infosys','Wipro','Capgemini','Accenture',
@@ -135,10 +184,10 @@ document.getElementById('enquiryForm').addEventListener('submit', e => {
   const name = form.name.value.trim(), email = form.email.value.trim(),
         phone = form.phone.value.replace(/\D/g, ''), program = form.program.value;
   if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || phone.length < 10 || !program) {
-    msg.textContent = 'Please fill your name, a valid email, 10-digit phone and program.';
+    msg.textContent = 'Please fill your name, a valid email, 10-digit mobile and program.';
     msg.className = 'form-msg err'; return;
   }
-  msg.textContent = `Thank you, ${name.split(' ')[0]}! Your enquiry for ${program} has been recorded. The admissions team will contact you soon.`;
+  msg.textContent = `Thank you, ${name.split(' ')[0]}! Your enquiry for ${program} is recorded. Our counsellors will call you soon.`;
   msg.className = 'form-msg ok';
   form.reset();
 });
