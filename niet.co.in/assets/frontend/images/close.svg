@@ -1,0 +1,1959 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>NIET</title>
+             <!-- Google Tag Manager -->
+          <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-N8C7ZG5');</script>
+          <!-- End Google Tag Manager -->	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+	<meta name="mobile-web-app-capable" content="yes" />
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+	<meta http-equiv="x-ua-compatible" content="IE=edge" />
+	<meta name="description" content="NIET">
+	<meta name="keywords" content="NIET">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://niet.co.in/assets/frontend/images/close.svg">
+	<meta property="og:title" content="NIET">
+	<meta property="og:description" content="NIET">
+	<meta property="og:image" content="https://niet.co.in/assets/frontend/images/logo.svg">
+	<!-- Twitter -->
+	<meta property="twitter:card" content="summary">
+	<meta name="twitter:domain" content="https://niet.co.in/" />
+	<meta property="twitter:url" content="https://niet.co.in/assets/frontend/images/close.svg">
+	<meta property="twitter:title" content="NIET">
+	<meta property="twitter:description" content="NIET">
+	<meta property="twitter:image" content="https://niet.co.in/assets/frontend/images/logo.svg">
+	<link rel="canonical" href="https://niet.co.in/assets/frontend/images/close.svg" />
+			<meta name="robots" content="index,follow">
+	
+
+	<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap" rel="stylesheet preconnect">
+	<link rel="shortcut icon" type="image/x-icon" href="https://niet.co.in/assets/frontend/images/favicon.ico">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/owl.carousel.min.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/aos.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/common.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/jquery-rbox.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/header.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/home-page.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/lightbox.min.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/niet-v.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/inner-page.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/inner-responsive.css">
+	<link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/footer.css">
+	<script>
+		var ENDPOINT = 'https://niet.co.in/';
+	</script>
+	<!-- <link rel="stylesheet" type="text/css" href="https://niet.co.in/assets/frontend/css/fancybox.css"> -->
+	<script>
+		var ENDPOINT = 'https://niet.co.in/';
+	</script>
+	<script src="https://niet.co.in/assets/frontend/js/jquery-3.5.1.min.js"></script>
+		<script type="application/ld+json">
+		{
+			"@context": "https://www.schema.org",
+			"@type": "CollegeOrUniversity",
+			"name": "Noida Institute of Engineering & Technology",
+			"url": "https://www.niet.co.in/",
+			"logo": "https://www.niet.co.in/assets/frontend/images/logo.svg",
+			"image": "https://www.niet.co.in/uploads/images/67aeeb7b01cc31739516795.png",
+			"description": "Best Engineering College in Greater Noida",
+			"address": {
+				"@type": "PostalAddress",
+				"streetAddress": "Noida Institute of Engineering Technology 19, Knowledge Park- II, Institutional Area,
+				Greater Noida,
+				Uttar Pradesh 201306 ",	
+				"addressLocality": "Greater Noida",
+				"addressRegion": "Uttar Pradesh ",
+				"postalCode": "201306",
+				"addressCountry": "India"
+			},
+			"contactPoint": {
+				"@type": "ContactPoint",
+				"telephone": "+91 8448384611 ",
+				"contactType": "Customer Support"
+			},
+			"aggregateRating": {
+				"@type": "AggregateRating",
+				"ratingValue": "91",
+				"bestRating": "100",
+				"worstRating": "1",
+				"ratingCount": "20"
+			},
+
+
+			"review": {
+				"@type": "Review",
+				"url": "https://www.niet.co.in/",
+				"author": {
+					"@type": "Person",
+					"name": "Noida Institute of Engineering & Technology",
+					"sameAs": ["https://www.facebook.com/NIET.Gr.Noida", "https://www.instagram.com/nietgreaternoida/"]
+				},
+
+				"publisher": {
+					"@type": "CollegeOrUniversity",
+					"name": "Noida Institute of Engineering & Technology",
+					"sameAs": "https://www.niet.co.in/"
+				},
+				"description": "NIET is one of the best engineering colleges in Greater Noida. It is known as top private B.Tech engineering college in Delhi NCR UP and best placement college in Greater Noida.",
+				"inLanguage": "en",
+				"reviewRating": {
+					"@type": "Rating",
+					"worstRating": 1,
+					"bestRating": 4,
+					"ratingValue": 3.8
+				}
+			}
+		}
+	</script>
+	
+
+
+
+
+</head>
+
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N8C7ZG5"height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->				<!--Group left Side Menu-->
+			<section class="leftside_menu">
+				<div class="hamberger">
+					<div class="slide-toggle">
+						<img class="hemburgure_icon" src="https://niet.co.in/assets/frontend/images/hemburgure-icon-second.svg" alt="icon"> <img class="close_icon" src="https://niet.co.in/assets/frontend/images/hemburgure-close-icon.svg" alt="icon">
+					</div>
+					<div class="side-menu">
+						<button type="button" class="close_btn"><img src="https://niet.co.in/assets/frontend/images/hemburgure-close-icon.svg" alt="icon"></button>
+						<ul class="sublevel-1">
+
+							<li class="has-submenu  default-active hoveron"> <a href="#">About NIET</a>
+																<ul class="submenu sublevel-2">
+									<h4>About NIET</h4>
+									<li class="has-submenu"> <a href="https://niet.co.in/about">Overview</a></li>
+																			<li class="has-submenu"> <a  href="https://niet.co.in/about/advisory-board">NIET Advisory Board</a>
+																					</li>
+
+																			<li class="has-submenu"> <a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Organizational.pdf">Organogram</a>
+																					</li>
+
+																			<li class="has-submenu"> <a target="_blank" href="https://niet.co.in/about/logo">Logo</a>
+																					</li>
+
+																	</ul>
+							</li>
+							<li class="has-submenu"><a href="#">Management</a>
+																									<ul class="submenu sublevel-2 ">
+										<h4>Management</h4>
+																					<li class="has-submenu"> <a  href="https://niet.co.in/management/leaders-talk">Leader's Talk</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/management/message-from-chairperson">Message from Chairperson</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/management/message-from-managing-director">Message from Managing Director</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/management/message-from-amd">Message from AMD</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/management/-message-from-director">Message from Director</a>
+																							</li>
+
+																			</ul>
+															</li>
+
+							<li class="has-submenu"> <a href="javascript:void(0);">Why Us</a>
+																									<ul class="submenu sublevel-2 whyus_menu">
+										<h4>Why Us</h4>
+																					<li class="has-submenu default-active"> <a  href="https://niet.co.in/why-us/overview">Overview</a>
+																							</li>
+
+																					<li class="has-submenu default-active"> <a  href="https://niet.co.in/why-us/membership">Membership</a>
+																							</li>
+
+																					<li class="has-submenu default-active"> <a  href="https://niet.co.in/why-us/awards-amp-accolades">Awards & Accolades</a>
+																							</li>
+
+																					<li class="has-submenu default-active"> <a  href="https://niet.co.in/why-us/rankings">Ranking and Ratings</a>
+																							</li>
+
+																					<li class="has-submenu default-active"> <a  href="javascript:void(0);">Committees</a>
+																									<ul class="submenu sublevel-3 show">
+																													<a href="https://niet.co.in/committees/statutory-committees">Statutory Committees</a>
+																													<a href="https://niet.co.in/committees/non-statutory-committees">Non Statutory Committees</a>
+																											</ul>
+																							</li>
+
+																					<li class="has-submenu default-active"> <a  href="javascript:void(0);">Student's Life</a>
+																									<ul class="submenu sublevel-3 show">
+																													<a href="https://niet.co.in/students-life/office-of-students-welfare">Office at Student’s Welfare</a>
+																													<a href="https://niet.co.in/students-life/student-clubs-societies">Student Societies & Club</a>
+																													<a href="https://niet.co.in/students-life/alumni">Alumni / Alumni Registration</a>
+																											</ul>
+																							</li>
+
+																					<li class="has-submenu default-active"> <a  href="https://niet.co.in/why-us/international-alliance">International Alliances</a>
+																							</li>
+
+																			</ul>
+															</li>
+
+							<li class="has-submenu not-bd"><a href="#">
+									Programs</a>
+								<ul class="submenu sublevel-2">
+									<h4>Programs</h4>
+
+																		<li class="has-submenu default-active hoveron"> <a href="#">
+											UG Programs</a>
+										<ul class="submenu sublevel-3 show">
+											<div class="row">
+
+																											<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-cse">
+																		B.Tech-Computer Science & Engineering <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-cse-regional">
+																		B.Tech-Computer Science & Engineering (Regional) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-cs">
+																		B.Tech-Computer Science <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-it">
+																		B.Tech-Information Technology <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-ece">
+																		B.Tech - Electronics & Communication Engineering <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-vlsi">
+																		B.Tech. in Electronics Engineering (VLSI Design and technology) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-me">
+																		B.Tech-Mechanical Engineering <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-biotechnology">
+																		B.Tech-Biotechnology <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-cse-data-science">
+																		B.Tech-CSE (Data Science) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-aiml">
+																		B.Tech-CSE (Artificial Intelligence and Machine Learning) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-cse-cyber-security">
+																		B. Tech CSE (Cyber-Security) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-in-csbs">
+																		B. Tech in Computer Science & Business Systems <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-iot">
+																		B.Tech-CSE (Internet of Things) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-in-cse-artificial-intelligence">
+																		B.Tech-CSE (Artificial Intelligence) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/mathematics-and-computing">
+																		B.Tech-Mathematics and Computing <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/bca">
+																		Bachelor of Computer Applications <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/bba">
+																		BBA - Bachelor of Business Administration <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-cse-artificial-intelligence-international-twinning">
+																		B.Tech CSE (Artificial Intelligence/International Twinning) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-cse-artificial-intelligence-and-machine-learning-international-twinning">
+																		B.Tech CSE (Artificial Intelligence and Machine Learning/International Twinning) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-information-technology-international-twinning-program">
+																		B.Tech Information Technology (International Twinning Program) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/b-tech-computer-science-engineering-international-twinning-program">
+																		B.Tech Computer Science & Engineering (International Twinning Program) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-mechanical-engineering-working-professionals">
+																		B.Tech - Mechanical Engineering (Working Professionals) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-electronics-communication-engineering-working-professionals">
+																		B.Tech-Electronics & Communication Engineering (Working Professionals) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/btech-computer-science-engineering-working-professionals">
+																		B.Tech - Computer Science & Engineering (Working Professionals) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																												<div class="col-md-6">
+																<li><a class="" href="https://niet.co.in/course/minor-degree-in-aiml">
+																		Minor Degree in AIML <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																			<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																		</svg></a> </li>
+
+															</div>
+																								</div>
+										</ul>
+									</li>
+								
+
+																	<li class="has-submenu default-active"> <a href="#">PG Programs</a>
+										<ul class="submenu sublevel-3 show">
+											<div class="row">													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/m-tech-in-cse">
+																M.Tech-Computer Science & Engineering <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mtech-mechanical-engineering-working-professionals">
+																M.Tech - Mechanical Engineering (Working Professionals) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mtech-ai">
+																M.Tech-Artificial Intelligence <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mtech-in-electronics-communication-engineering-vlsi-design">
+																M. Tech in VLSI Design <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mtech-biotechnology">
+																M.Tech-Biotechnology <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mca">
+																Master of Computer Applications <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mba">
+																MBA - Master of Business Administration <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mtech-computer-science-engineering-working-professionals">
+																M.Tech - Computer Science & Engineering (Working Professionals) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mba-innovation-entrepreneurship-venture-development">
+																MBA-(Innovation, Entrepreneurship & Venture Development) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/mba-marketing-and-finance">
+																MBA (Marketing and Finance) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="" href="https://niet.co.in/course/m-tech-in-me">
+																M.Tech-Mechanical Engineering <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="nav_integrated" href="https://niet.co.in/course/bca-mca-integrated">
+																Master of Computer Applications (Integrated) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="nav_integrated" href="https://niet.co.in/course/bba-mba-integrated">
+																BBA + MBA (Integrated) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>													<div class="col-md-6">
+
+														<li><a class="nav_integrated" href="https://niet.co.in/course/btech-mtech-integrated">
+																Master of Integrated Technology in Computer Science and Engineering <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a>
+														</li>
+
+													</div>											</div>
+										</ul>
+									</li>
+								
+
+
+
+
+																	<li class="has-submenu default-active"> <a href="#">
+									Diploma Programs</a>
+										<ul class="submenu sublevel-3 show">
+											<div class="row">
+																									<div class="col-md-6">
+														<li><a class="nav_integrated" href="https://niet.co.in/course/advance-diploma-in-automotive-mechatronics-adam">
+																Advanced Diploma in Automotive Mechatronics (ADAM) <svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+																	<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+																</svg></a> </li>
+													</div>
+																							</div>
+										</ul>
+									</li>
+
+
+									<a href="https://niet.co.in/courses" class="bav_btn"><svg xmlns="http://www.w3.org/2000/svg" width="5.768" height="9.768" viewBox="0 0 5.768 9.768">
+											<path id="Path_275" data-name="Path 275" d="M198,155l4,4-4,4" transform="translate(-197.116 -154.116)" fill="none" stroke="#000" stroke-linecap="round" stroke-width="1.25"></path>
+										</svg></a>
+																</ul>
+							</li>
+
+
+							<li class="has-submenu admission_sec"><a href="#">Admissions</a>
+																									<ul class="submenu sublevel-2 ">
+										<h4>Admissions</h4>
+																					<li class="has-submenu"> <a  class="" href="https://niet.co.in/admissions/special-features-of-niet">Special Features of NIET</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="" href="https://niet.co.in/admissions/eligibility-admission-process">Eligibility & Admission process</a>
+																							</li>
+																					<li class="has-submenu"> <a target="_blank" class="" href="https://applynow.niet.co.in/">Admission Form</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="" href="https://niet.co.in/admissions/direct-admission">Direct Admission</a>
+																							</li>
+																					<li class="has-submenu"> <a target="_blank" class="cta_payment" href="https://axisbpayments.razorpay.com/nietadmission">Payment Procedure</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="cta_payment" href="https://niet.co.in/admissions/faqs">FAQs</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="cta_payment" href="https://niet.co.in/admissions/cancellation-refund-policy">Cancellation & Refund Policy</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="cta_payment" href="https://niet.co.in/admissions/anti-ragging-committee">Anti Ragging</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="cta_payment" href="https://niet.co.in/admissions/brochure">Brochure</a>
+																							</li>
+																					<li class="has-submenu"> <a  class="cta_payment" href="https://niet.co.in/admissions/counselling-2026">Counselling 2026</a>
+																							</li>
+																			</ul>
+															</li>
+
+							<li class="has-submenu admission_sec"><a href="#">Academics</a>
+																									<ul class="submenu sublevel-2 ">
+										<h4>Academics</h4>
+																					<li class="has-submenu"> 
+                                                <a  href="https://niet.co.in/academics/message-from-associate-director-academics">
+                                                    Message from Associate Director Academics                                                </a>
+																							</li>
+
+																					<li class="has-submenu"> 
+                                                <a  href="https://niet.co.in/academics/deans">
+                                                    Message from Deans                                                </a>
+																							</li>
+
+																					<li class="has-submenu"> 
+                                                <a  href="https://www.niet.co.in/departments">
+                                                    Departments                                                </a>
+																							</li>
+
+																					<li class="has-submenu"> 
+                                                <a  href="https://niet.co.in/academics/academic-calendar">
+                                                    Academic Calendar                                                </a>
+																							</li>
+
+																					<li class="has-submenu"> 
+                                                <a  href="https://niet.co.in/academics/syllabus">
+                                                    Syllabus                                                </a>
+																							</li>
+
+																					<li class="has-submenu"> 
+                                                <a  href="https://www.niet.co.in/examination/#ordinance">
+                                                    Guidelines & Policies                                                </a>
+																							</li>
+
+																					<li class="has-submenu"> 
+                                                <a  href="https://niet.co.in/academics/process-figure">
+                                                    Process Figure                                                </a>
+																							</li>
+
+																			</ul>
+															</li>
+
+
+														<li class="has-submenu"><a href="https://niet.co.in/iqac/">IQAC</a></li>
+							
+							<li class="has-submenu"><a href="#">Infrastructure</a>
+																									<ul class="submenu sublevel-2 whyus_menu">
+										<h4>Infrastructure</h4>
+																					<li class="has-submenu"> <a  href="https://niet.co.in/infrastructure/academic-facilities">Academic Facilities</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/infrastructure/campus-facilities">Campus Facilities</a>
+																									<ul class="submenu sublevel-3">
+																													<a href="https://niet.co.in/campus-facilities/about-hostel">Hostel Facilities</a>
+																													<a href="https://niet.co.in/campus-facilities/other-facility">Other Facilities</a>
+																											</ul>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/infrastructure/energy-audit">Energy Audit</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/infrastructure/environment-audit">Environment Audit</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/sports-health-facilities/sports">Sports & Health Facilities</a>
+																									<ul class="submenu sublevel-3">
+																													<a href="https://niet.co.in/sports-health-facilities/sports">Sports Facilities</a>
+																													<a href="https://niet.co.in/sports-health-facilities/counselling">Counselling</a>
+																													<a href="https://niet.co.in/sports-health-facilities/medical-room">Medical Room</a>
+																											</ul>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/infrastructure/green-audit">Green Audit</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/infrastructure/sustainability-metrics-dashboard-1">Sustainability Metrics Dashboard</a>
+																							</li>
+
+																			</ul>
+															</li>
+
+							<li class="has-submenu"><a href="#">Innovation Labs</a>
+																									<ul class="submenu sublevel-2 ">
+										<h4>Innovation Labs</h4>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/innovation-labs">Overview</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/innovation-labs/current-facilities">Current Facilities</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/innovation-labs/gallery">Gallery</a>
+																							</li>
+
+																			</ul>
+															</li>
+
+
+							<li class="has-submenu"><a href="#"> Placement</a>
+																									<ul class="submenu sublevel-2 ">
+										<h4>Placement</h4>
+																					<li class="has-submenu"> <a  href="https://niet.co.in/placement/overview">Overview</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/placement/placement-records">Placement Records</a>
+																							</li>
+
+																					<li class="has-submenu"> <a target="_blank" href="https://www.niet.co.in/uploads/images/6893314c4c5a81754476876.pdf">Placement Policy</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/placement/placement-news-activities">Placement News & Activities</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/placement/placement-testimonials">Placements Testimonials</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/placement/internship">Internship</a>
+																							</li>
+
+																					<li class="has-submenu"> <a  href="https://niet.co.in/placement/our-team-1">Our Team</a>
+																							</li>
+
+																			</ul>
+															</li>
+
+							<li><a href="https://cge.niet.co.in/" target="_blank">Center for Global Engagement</a></li>
+
+							<li class="has-submenu admission_sec"><a href="#">Examination</a>
+																									<ul class="submenu sublevel-2 ">
+										<h4>Examination</h4>
+																					<li class="has-submenu"> <a target="_blank" href="https://www.tcsion.com/SelfServices/">Result, Download admit Card, Academic Registration & Exam Enrollment</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination/#pre-question-paper">Question Paper (Previous year) Regular/COP</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination/#fee-stru">Circular</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination">Course code</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination">Branch Code</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination">Subject Code</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination/#pre-question-paper">Question Paper Structures</a>
+																							</li>
+																					<li class="has-submenu"> <a  href="https://www.niet.co.in/examination/#ordinance">Ordinance</a>
+																							</li>
+																			</ul>
+															</li>
+
+
+
+							<li class="has-submenu"><a href="#">Research</a>
+																			<ul class="submenu sublevel-2 whyus_menu">
+								<h4>Research</h4>
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/overview" >Overview</a>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/areas-of-research" >Areas of Research</a>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/journals" >Journals@NIET</a>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/patents" >Patents</a>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/publications" >Publications</a>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/research-projects" >Research Projects</a>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="javascript:void(0)" >Conference@NIET</a>
+																					<ul class="submenu sublevel-3">
+																									<a href="https://www.niet.co.in/research/conference/icaai5gi2024-09-10-aug-2024" >ICAAI5GI2024 (09-10 Aug 2024)</a>
+																																						<a href="https://www.niet.co.in/research/conference/nisme-2k24" >NISME 2K24</a>
+																																						<a href="javascript:void(0)/eai-sus-dev-2023" >EAI SUS-DEV 2023</a>
+																																						<a href="javascript:void(0)/icbacst" >ICBACST</a>
+																																						<a href="javascript:void(0)/icbacst-2" >ICBACST-2</a>
+																																						<a href="https://www.niet.co.in/ieee-conference-2024/" >IEEE Conference 2024</a>
+																																						<a href="https://www.niet.co.in/ieee-conference-2025/" >IEEE Conference 2025</a>
+																																						<a href="https://www.niet.co.in/research/conference/Biotrendz-2025" >BioTrendz 2025</a>
+																											<a href="https://niet.co.in/conference/biotrendz-2026/">BioTrendz 2026</a>
+																																						<a href="https://www.niet.co.in/ieee-conference-2026/" >IEEE Conference 2026</a>
+																																						<a href="https://niet.co.in/somcon-2026/" >SomCon 2026</a>
+																																						<a href="https://niet.co.in/icammts-2026/" target="_blank">ICAMMTS 2026</a>
+																																						<a href="https://www.niet.co.in/ieee-conference-2027/" >IEEE Conference 2027</a>
+																																				</ul>
+																			</li>
+
+																	<li class="has-submenu default-active"> <a  href="https://niet.co.in/research/open-educational-resources" >Open Educational Resources</a>
+																			</li>
+
+															</ul>
+											</li>
+
+
+
+					<li class="has-submenu admission_sec">
+						<a href="https://niet.co.in/happenings">Happenings</a>
+						<ul class="submenu sublevel-2 ">
+							<h4>Happenings</h4>
+							<li class="has-submenu">
+								<a href="https://niet.co.in/happenings/events">Events</a>
+							</li>
+							<!--<li class="has-submenu">
+								<a href="https://niet.co.in/happenings/news">News</a>
+							</li>-->
+							<li class="has-submenu">
+								<a href="https://niet.co.in/happenings/print-ads">Print Ads</a>
+							</li>
+							<li class="has-submenu">
+								<a href="https://niet.co.in/happenings/workshop-and-activity">Workshop and Activity</a>
+							</li>
+                            <li class="has-submenu">
+                                <a href="https://niet.co.in/happenings/hackathon/Innovate-X-NIET-1.0">
+                                    Hackathon
+                                </a>
+                            </li>
+
+                            <li class="has-submenu">
+								<a href="https://niet.co.in/quick-links/pulse-newsletter">Pulse Newsletter</a>
+							</li>
+                            <li class="has-submenu">
+								<a href="https://niet.co.in/quick-links/times">Times Newsletter</a>
+							</li>
+                            <li class="has-submenu">
+								<a href="https://niet.co.in/quick-links/sangam-newsletter">Sangam Magazine</a>
+							</li>
+						</ul>
+					</li>
+
+
+                  
+
+
+
+
+
+						</ul>
+						<ul class="bot-menu">
+							<!-- <li><a href="https://niet.co.in/happenings">Happenings</a></li> -->
+							<li><a href="https://niet.co.in/quick-links/incubator">NIET Technology Business Incubator</a></li>
+							<li><a href="https://cge.niet.co.in/" target="_blank">Center for Global Engagement</a></li>
+							<li><a href="https://niet.co.in/careers">Careers</a></li>
+
+							<li><a href="https://niet.co.in/contact-us">Contact</a></li>
+							<li><a href="https://niet.co.in/why-us/students-life/alumni">Alumni</a></li>
+							<li><a href="https://niet.co.in/testimonials">Testimonials</a></li>
+							<li><a href="https://niet.co.in/blog">Blog</a></li>
+							<li><a href="https://niet.co.in/quick-links/edit-niet">EDIT @NIET</a></li>
+							<li><a href="https://niet.co.in/quick-links/iic-niet">IIC@NIET</a></li>
+							<li><a href="https://niet.co.in/entrepreneurial-cell">Entrepreneurial Cell</a></li>
+							<li><a href="https://niet.co.in/happenings/gallery">Gallery</a></li>
+							<li><a href="https://niet.co.in/happenings/print-ads">Print Ads</a></li>
+
+						</ul>
+					</div>
+				</div>
+			</section>
+			<!--Group Side Menu-->
+			<section class="main_content">
+				<header class="inner_header">
+                
+					<div class="row">
+						<div class="col-lg-6 col-md-6">
+							<div class="navbar-brand">
+								<a class="hdr-logo" href="https://niet.co.in/"><img src="https://niet.co.in/assets/frontend/images/logo.svg" class="img-fluid" alt="Logo"></a>
+								<a href="https://niet.co.in/"><img src="https://niet.co.in/assets/frontend/images/logo/gfr.png" class="img-fluid gfr" alt="Logo"></a>
+							</div>
+						</div>
+						<div class="col-lg-6 col-md-6">
+							<div class="admission_help no-img-text  ">
+								<p>ADMISSION HELP</p>
+								<ul>
+									<a href="mailto:admission@niet.co.in" class="cta_adm_mail"><img src="https://niet.co.in/assets/frontend/images/inner-pg-m-icon.svg" alt="icon">admission@niet.co.in</a>
+									<a href="tel:+918010500700" class="cta_adm_call"><img src="https://niet.co.in/assets/frontend/images/inner-pg-p-icon.svg" alt="icon"> +91-8010-500-700</a>
+								</ul>
+								<a target="_blank" href="https://applynow.niet.co.in/" class="applynow_btn cta_applynow">Apply Online 2026</a>
+							</div>
+						</div>
+					</div>
+				</header>
+				
+	
+	   <div class="breadcrum">
+			<div class="container_lg">
+				<div class="row">
+					<div class="col-lg-5">
+						<div class="bread error-page" data-aos="fade-down">
+							<ul class="breadcrumb">
+								<li><a href="https://niet.co.in/">Home</a></li>
+								<li>404 Error</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+	   </div>
+
+	 <div class="inner-title m-0 p-0">
+      <div class="container">
+          <h1>404 Error</h1>
+		
+      </div>
+   	</div>
+
+	<div class="about-1">
+		<div class="container">
+			<p>
+						<blockquote data-aos="fade-up" data-aos-easing="ease" data-aos-delay="100" class="aos-init aos-animate">404 - Page Not Found<br>Sorry! Cannot seem to find the page you were looking for.</blockquote>
+				
+					</p>
+		<div class="plc-v-mor pt-5 text-center">
+			<a href="https://niet.co.in/" class="applynow_btn">Back to home</a>
+		</div>
+		</div>
+	</div>
+	
+
+</section>
+<footer class="desktop_footer">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12 d-lg-flex">
+
+				<div class="f-menu" data-aos="fade-up" data-aos-duration="1200">
+					<h5>Academic</h5>
+										<ul class="f-menu-btm">
+													<li><a  href="https://niet.co.in/academics/syllabus">Syllabus</a></li>
+													<li><a  href="https://niet.co.in/academics/academic-calendar">Academic Calendar</a></li>
+													<li><a  href="https://www.niet.co.in/examination/">Guidelines & Policies</a></li>
+													<li><a  href="https://www.niet.co.in/departments">Departments</a></li>
+													<li><a  href="https://niet.co.in/academics/deans">Deans</a></li>
+													<li><a  href="https://niet.co.in/academics/process-figure">Process Figure</a></li>
+													<li><a  href="https://niet.co.in/academics/message-from-associate-director-academics">Message from Associate Director Academics</a></li>
+												 <li><a href="https://niet.co.in/courses">UG Programs</a></li>						 <li><a href="https://niet.co.in/courses">PG Programs</a></li>						 <li><a href="https://niet.co.in/courses">Diploma Programs</a></li>					</ul>
+
+                    <h5>Quick Link</h5>
+                    					<ul>
+                                        <li><a  href="https://niet.co.in/quick-links/edit-niet">EDIT @NIET</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/iic-niet">IIC@NIET</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/niet-nisp">NIET NISP</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/incubator">NIET Technology Business Incubator</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/about-pfs">About PFS</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/grievance-cell">Grievance Redressal Cell</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/women-empowerment-committee">Women Empowerment Committee</a></li>
+                                        <li><a  href="https://niet.co.in/quick-links/tender">TENDER</a></li>
+                                        <li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/ARIIA-Atal-Ranking-of-Institutions-on-Innovation-Achievements.pdf">ARIIA</a></li>
+                    
+
+					</ul>
+
+
+				</div>
+
+				<div class="f-menu" data-aos="fade-up" data-aos-duration="1600">
+					<h5>Admissions</h5>
+																<ul class="f-menu-btm">
+															<li><a  class="" href="https://niet.co.in/admissions/special-features-of-niet">Special Features of NIET</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/eligibility-admission-process">Eligibility & Admission process</a></li>
+															<li><a target="_blank" class="cta_applynow" href="https://applynow.niet.co.in/">Admission Form</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/direct-admission">Direct Admission</a></li>
+															<li><a target="_blank" class="cta_payment" href="https://axisbpayments.razorpay.com/nietadmission">Payment Procedure</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/faqs">FAQs</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/cancellation-refund-policy">Cancellation & Refund Policy</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/anti-ragging-committee">Anti Ragging</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/brochure">Brochure</a></li>
+															<li><a  class="" href="https://niet.co.in/admissions/counselling-2026">Counselling 2026</a></li>
+													</ul>
+					                    <ul class="quick_link_menu">
+
+                    							<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Mandatory-Disclosure.pdf" class="">Mandatory Disclosure</a></li>
+													<li><a  href="https://niet.co.in/quick-links/nirf-data-niet" class="">NIRF</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/RTI.pdf" class="">RTI</a></li>
+													<li><a  href="https://niet.co.in/quick-links/terms-and-conditions" class="">Terms and Conditions</a></li>
+													<li><a  href="https://niet.co.in/quick-links/approvals" class="">Approvals</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/By Laws.pdf" class="">Society By laws</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Resolution of Society _ Signed.pdf" class="">Resolution of the society</a></li>
+													<li><a  href="https://www.niet.co.in/academics/process-figure" class="">Process</a></li>
+						                    </ul>
+
+				</div>
+
+                <div class="f-menu" data-aos="fade-up" data-aos-duration="1200">
+
+<h5>Infrastructure</h5>
+             <ul>
+                          <li> <a  href="https://niet.co.in/infrastructure/academic-facilities">Academic Facilities</a></li>
+                          <li> <a  href="https://www.niet.co.in/infrastructure/campus-facilities">Campus Facilities</a></li>
+                          <li> <a  href="https://niet.co.in/infrastructure/energy-audit">Energy Audit</a></li>
+                          <li> <a  href="https://niet.co.in/infrastructure/environment-audit">Environment Audit</a></li>
+                          <li> <a  href="https://www.niet.co.in/sports-health-facilities/sports">Sports & Health Facilities</a></li>
+                          <li> <a  href="https://niet.co.in/infrastructure/green-audit">Green Audit</a></li>
+                          <li> <a  href="https://niet.co.in/infrastructure/sustainability-metrics-dashboard-1">Sustainability Metrics Dashboard</a></li>
+                  </ul>
+      
+       <h5><a href="https://niet.co.in/about">About NIET</a></h5>
+    <!-- below commented  by ajay to hide about niet >
+       <!--            <h5><a  href="https://niet.co.in/about/advisory-board">NIET Advisory Board</a></h5>
+                  <h5><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Organizational.pdf">Organogram</a></h5>
+                  <h5><a target="_blank" href="https://niet.co.in/about/logo">Logo</a></h5>
+        -->
+
+
+
+       <h5><a href="https://niet.co.in/research/overview">Research</a></h5>
+       <h5><a href="https://niet.co.in/innovation-labs">Innovation Labs</a></h5>
+       <h5><a href="https://niet.co.in/placement/overview">Placement</a></h5>
+       <ul class="last-ul">
+                       <li><a  href="https://niet.co.in/quick-links/committee">Committees</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/policies">Policies</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/e-content">E-Content</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/privacy-policies">Privacy Policy</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/feedback">Feedback</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/aicte-eoa">AICTE EOA</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/nba-dcs">NBA DCS</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/balance-sheet">Balance Sheet</a></li>
+                            <li><a  href="https://niet.co.in/quick-links/students-list">Students List</a></li>
+            </ul>
+
+</div>
+
+
+				<div class="f-menu" data-aos="fade-up" data-aos-duration="2400">
+
+					<h5>Registrar Office</h5>
+					<ul>
+						<li><a href="https://www.niet.co.in/assets/frontend/pdf/Original-Marksheets-and-Degree.pdf" target="_blank">Request for AKTU's Original Mark Sheets and Degree by Post</a></li>
+						<li><a href="https://niet.instituteoncloud.com/NocModule/NOCGenerateOTP" target="_blank">Refund of Caution Money (till-2025 pass out) </a></li>
+						<li><a href="https://www.niet.co.in/admissions/cancellation-refund-policy" target="_blank">Cancellation & Refund Policy </a></li>
+						<li><a href="https://www.niet.co.in/assets/frontend/pdf/NIET-Students-Handbook.pdf" target="_blank">Students' Handbook </a></li>
+						<li><a href="https://www.niet.co.in/assets/frontend/pdf/NIET-FAQ.pdf" target="_blank">FAQ</a></li>
+					</ul>
+					<h5>Subscribe with us</h5>
+					<form id="newsletter_form">
+						<input type="hidden" name="prev_url" id="prev_url" value="https://niet.co.in/assets/frontend/css/jquery-rbox.css">
+						<div class="input_subscribe">
+							<input type="text" class="newsletter_email validation_required" id="newsletteremail" name="newsletteremail" placeholder="Enter Email Address" required>
+							<h6 id="newsletter_form_email_error"></h6>
+							<a href="javascript:void(0)" id="newsletter_submit"><img src="https://niet.co.in/assets/frontend/images/Arrow02.svg" class="img-fluid" alt=""></a>
+							<img class="newsleter_loader" src="https://niet.co.in/assets/frontend/images/loader.gif" style="display:none; margin: -18px 0px 23px 14px;" alt="NIET Greater Noida">
+						</div>
+						<p class="email_error" id=""></p>
+					</form>
+
+                    <h5>Portal Links</h5>
+					<ul>
+						<li><a href="https://www.tcsion.com/SelfServices/" target="_blank">Student Portal </a></li>
+						<!-- <li><a href="https://niet.instituteoncloud.com/Account/Login?ReturnUrl=%2F" target="_blank">Staff Portal </a></li> -->
+						<li><a href="https://nietcloud.niet.co.in/login.htm" target="_blank">NIET ERP </a></li>
+						<li><a href="https://www.tcsion.com/home/" target="_blank">Examination Portal </a></li>
+					</ul>
+
+
+					<h5>Follow Us</h5>
+					<div class="footer_socmedia">
+						<!-- <span>Follow Us</span> -->
+						<ul>
+							<li><a target="_blank" href="https://www.facebook.com/NIET.Gr.Noida"><img src="https://niet.co.in/assets/frontend/images/social-four.svg" alt="icon" /></a></li>
+							<li><a target="_blank" href="https://twitter.com/niet_grnoida"><img src="https://niet.co.in/assets/frontend/images/social-one.svg" alt="icon" /></a></li>
+							<li><a target="_blank" href="https://www.youtube.com/@nietgreaternoida"><img src="https://niet.co.in/assets/frontend/images/social-two.svg" alt="icon" /></a></li>
+							<li><a target="_blank" href="https://www.instagram.com/nietgreaternoida/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw"><img src="https://niet.co.in/assets/frontend/images/social-three.svg" alt="icon" /></a></li>
+							<li><a target="_blank" href="https://www.linkedin.com/school/noida-institute-of-engineering-&-technology/"><img src="https://niet.co.in/assets/frontend/images/social-five.svg" alt="icon" /></a></li>
+							<li><a target="_blank" href="https://www.threads.net/@nietgreaternoida"><img src="https://niet.co.in/assets/frontend/images/threads.jpg" alt="icon" /></a></li>
+
+						</ul>
+					</div>
+
+
+
+					<div class="copyright">
+						<p><a href="https://niet.co.in/sitemap">Sitemap</a>  // <a href="https://niet.co.in/disclaimer">Disclaimer</a></p>
+					</div>
+                    <div class="footer_address">
+						<p>Copyright 2026 NIET - All Rights Reserved</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<footer class="mobile_footer">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12">
+				<ul class="f-m-links">
+					<li><a href="https://niet.co.in/about">About Us</a></li>
+					<li><a href="https://niet.co.in/innovation-labs">Innovation Labs</a></li>
+					<li><a href="https://niet.co.in/research/overview">Research</a></li>
+					<li><a href="https://niet.co.in/departments">Academics</a></li>
+					<li><a href="https://niet.co.in/courses">Programmes</a></li>
+					<li><a href="https://niet.co.in/infrastructure/academic-facilities">Academic Facilities</a></li>
+					<li><a href="https://niet.co.in/placement/overview">Placements</a></li>
+					<li><a href="https://niet.co.in/happenings">Happenings</a></li>
+				</ul>
+				<div class="other-linkss navbar">
+					<button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">Quick Links
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+
+					<ul class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    													<li><a  href="https://niet.co.in/quick-links/edit-niet">EDIT @NIET</a></li>
+													<li><a  href="https://niet.co.in/quick-links/iic-niet">IIC@NIET</a></li>
+													<li><a  href="https://niet.co.in/quick-links/niet-nisp">NIET NISP</a></li>
+													<li><a  href="https://niet.co.in/quick-links/incubator">NIET Technology Business Incubator</a></li>
+													<li><a  href="https://niet.co.in/quick-links/about-pfs">About PFS</a></li>
+													<li><a  href="https://niet.co.in/quick-links/grievance-cell">Grievance Redressal Cell</a></li>
+													<li><a  href="https://niet.co.in/quick-links/women-empowerment-committee">Women Empowerment Committee</a></li>
+													<li><a  href="https://niet.co.in/quick-links/tender">TENDER</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/ARIIA-Atal-Ranking-of-Institutions-on-Innovation-Achievements.pdf">ARIIA</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Mandatory-Disclosure.pdf">Mandatory Disclosure</a></li>
+													<li><a  href="https://niet.co.in/quick-links/nirf-data-niet">NIRF</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/RTI.pdf">RTI</a></li>
+													<li><a  href="https://niet.co.in/quick-links/terms-and-conditions">Terms and Conditions</a></li>
+													<li><a  href="https://niet.co.in/quick-links/approvals">Approvals</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/By Laws.pdf">Society By laws</a></li>
+													<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Resolution of Society _ Signed.pdf">Resolution of the society</a></li>
+													<li><a  href="https://www.niet.co.in/academics/process-figure">Process</a></li>
+													<li><a  href="https://niet.co.in/quick-links/committee">Committees</a></li>
+													<li><a  href="https://niet.co.in/quick-links/policies">Policies</a></li>
+													<li><a  href="https://niet.co.in/quick-links/e-content">E-Content</a></li>
+													<li><a  href="https://niet.co.in/quick-links/privacy-policies">Privacy Policy</a></li>
+													<li><a  href="https://niet.co.in/quick-links/feedback">Feedback</a></li>
+													<li><a  href="https://niet.co.in/quick-links/aicte-eoa">AICTE EOA</a></li>
+													<li><a  href="https://niet.co.in/quick-links/nba-dcs">NBA DCS</a></li>
+													<li><a  href="https://niet.co.in/quick-links/balance-sheet">Balance Sheet</a></li>
+													<li><a  href="https://niet.co.in/quick-links/students-list">Students List</a></li>
+						
+					</ul>
+
+
+				</div>
+				<div class="other-linkss navbar">
+					<button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarRegistrarOffice" aria-controls="navbarRegistrarOffice" aria-expanded="false" aria-label="Toggle navigation">Registrar Office
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<ul class="collapse navbar-collapse" id="navbarRegistrarOffice">
+						<li><a href="https://www.niet.co.in/assets/frontend/pdf/Original-Marksheets-and-Degree.pdf" target="_blank">Request for AKTU's Original Mark Sheets and Degree by Post</a></li>
+						<li><a href="https://niet.instituteoncloud.com/NocModule/NOCGenerateOTP" target="_blank">Refund of Caution Money (till-2024 pass out) </a></li>
+						<li><a href="https://www.niet.co.in/admissions/cancellation-refund-policy" target="_blank">Cancellation & Refund Policy </a></li>
+						<li><a href="https://www.niet.co.in/assets/frontend/pdf/NIET-Students-Handbook.pdf" target="_blank">Students' Handbook </a></li>
+						<li><a href="https://www.niet.co.in/assets/frontend/pdf/NIET-FAQ.pdf" target="_blank">FAQ</a></li>
+					</ul>
+				</div>
+
+                <div class="other-linkss navbar">
+					<button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPortalLinks" aria-controls="navbarPortalLinks" aria-expanded="false" aria-label="Toggle navigation">Portal Links
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+					<ul class="collapse navbar-collapse" id="navbarPortalLinks">
+						<li><a href="https://www.tcsion.com/SelfServices/" target="_blank">Student Portal </a></li>
+						<li><a href="https://nietcloud.niet.co.in/login.htm" target="_blank">NIET ERP </a></li>
+						<li><a href="https://www.tcsion.com/home/" target="_blank">Examination Portal </a></li>
+					</ul>
+				</div>
+
+                
+				<div class="footer_socmedia">
+					<form id="newsletter_formmob">
+						<input type="hidden" name="prev_url" id="prev_url" value="https://niet.co.in/assets/frontend/css/jquery-rbox.css">
+						<span class="pb-0">Subscribe with us</span>
+						<div class="input_subscribe">
+							<input type="text" class="newsletter_email validation_required" id="newsletteremailmob" name="newsletteremail" placeholder="Enter Email Address" required>
+							<h6 id="newsletter_formmob_email_error"></h6>
+							<a href="javascript:void(0)" id="newsletter_submitmob"><img src="https://niet.co.in/assets/frontend/images/Arrow02.svg" class="img-fluid" alt=""></a>
+							<img class="newsleter_loadermob" src="https://niet.co.in/assets/frontend/images/loader.gif" style="display:none; margin: -18px 0px 23px 14px;" alt="NIET Greater Noida">
+						</div>
+					</form>
+
+
+
+
+					<p><a href="https://niet.co.in/sitemap">Sitemap</a>  // <a href="https://niet.co.in/disclaimer">Disclaimer</a></p>
+					<span>Follow Us</span>
+					<ul>
+						<li><a target="_blank" href="https://www.facebook.com/NIET.Gr.Noida"><img src="https://niet.co.in/assets/frontend/images/social-four.svg" alt="icon" /></a></li>
+						<li><a target="_blank" href="https://twitter.com/niet_grnoida"><img src="https://niet.co.in/assets/frontend/images/social-one.svg" alt="icon" /></a></li>
+						<li><a target="_blank" href="https://www.youtube.com/@nietgreaternoida"><img src="https://niet.co.in/assets/frontend/images/social-two.svg" alt="icon" /></a></li>
+						<li><a target="_blank" href="https://www.instagram.com/nietgreaternoida/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw"><img src="https://niet.co.in/assets/frontend/images/social-three.svg" alt="icon" /></a></li>
+						<li><a target="_blank" href="https://www.linkedin.com/school/noida-institute-of-engineering-&-technology/"><img src="https://niet.co.in/assets/frontend/images/social-five.svg" alt="icon" /></a></li>
+						<li><a target="_blank" href="https://www.threads.net/@nietgreaternoida"><img src="https://niet.co.in/assets/frontend/images/threads.jpg" alt="icon" /></a></li>
+					</ul>
+				</div>
+				<div class="copyright">
+					<p>Copyright © 2026 NIET - All Rights Reserved</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<section class="mobile-bottom-menu">
+	<ul class="">
+		<li>
+			<a href="javascript:void(0);" class="m-courses togglee">
+				<figure>
+					<img src="https://niet.co.in/assets/frontend/images/ionic-md-school.svg" alt="icon">
+				</figure>
+				<figure class="menu-red">
+					<img src="https://niet.co.in/assets/frontend/images/awesome-book-open-red.svg" alt="icon">
+				</figure>
+				<p>Courses</p>
+			</a>
+		</li>
+		<li>
+			<a href="javascript:void(0);" class="m_admissions togglee">
+				<figure>
+					<img src="https://niet.co.in/assets/frontend/images/ionic-md-school-one.svg" alt="icon">
+				</figure>
+				<figure class="menu-red">
+					<img src="https://niet.co.in/assets/frontend/images/ionic-md-school-one-red.svg" alt="icon">
+				</figure>
+				<p>Admissions</p>
+			</a>
+		</li>
+		<li>
+			<a href="javascript:void(0);" class="m-contact togglee">
+				<figure>
+					<img src="https://niet.co.in/assets/frontend/images/awesome-phone.svg" alt="icon">
+				</figure>
+				<figure class="menu-red">
+					<img src="https://niet.co.in/assets/frontend/images/awesome-phone-red.svg" alt="icon">
+				</figure>
+				<p>Contact</p>
+			</a>
+		</li>
+
+		<li>
+			<a href="javascript:void(0)" class="m-menu togglee">
+				<figure>
+					<img src="https://niet.co.in/assets/frontend/images/ionic-md-menuone.svg" alt="icon">
+				</figure>
+				<figure class="menu-red">
+					<img src="https://niet.co.in/assets/frontend/images/ionic-md-menu-red.svg" alt="icon">
+				</figure>
+				<p>Menu</p>
+			</a>
+		</li>
+	</ul>
+	<div class="mob_courses m-pop sec">
+		<ul class="menu_mobile">
+			<li class="menu_item">
+				<a href="javascript:void(0)">NIET - Autonomous Institute <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+				<ul class="sub_menu">
+					<li class="menu_item"><a href="https://niet.co.in/faculty-of-engineering">School of Engineering </a></li>
+					<li><a href="https://niet.co.in/school-of-management">School of Management</a></li>
+					<li><a href="https://niet.co.in/school-of-computer-application">School of Computer Application </a></li>
+				</ul>
+			</li>
+
+			<li class="menu_item">
+				<a href="javascript:void(0)">NIET - Pharmacy Institute <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+				<ul class="sub_menu">
+					<li><a href="https://nietpharmacy.co.in/" target="_blank" rel="noopener">42<sup>nd</sup> All India Rank for Phamacy Institute by NIRF 2023. </a></li>
+				</ul>
+			</li>
+			<li class="menu_item">
+				<a href="javascript:void(0)">NIET - MCA Institute <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+				<ul class="sub_menu">
+					<li><a href="https://nietbschool.com/" target="_blank">Post Graduate Diploma in Management (PGDM) </a></li>
+				</ul>
+			</li>
+			<li class="menu_item">
+				<a href="javascript:void(0)">School of Future Skills <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+				<ul class="sub_menu">
+					<li><a href="https://niet.co.in/students-life/school-of-future-skills">The Global Accelerated PGDM Programme aims to project the two-way analogy principle </a></li>
+				</ul>
+			</li>
+
+		</ul>
+		<div class="mob-admm">
+			<li>
+				<a class="mob_applybtn" href="https://cge.niet.co.in/" target="_blank">Center for Global Engagement</a>
+			</li>
+			<li>
+				<a class="mob_applybtn" href="https://niet.co.in/courses">UG Programs</a>
+			</li>
+			<li>
+				<a class="mob_applybtn" href="https://niet.co.in/courses">PG Programs</a>
+			</li>
+		</div>
+
+	</div>
+	<!--course-end-->
+
+	<div class="mob_admissions m-pop sec">
+
+		<div class="mob-admm">
+			<h4>ADMISSION HELP</h4>
+			<a class="mob_applybtn" href="mailto:admission@niet.co.in">
+				<figure><img src="https://niet.co.in/assets/frontend/images/admision-mail.svg" alt="icon"></figure> admission@niet.co.in
+			</a>
+			<a class="mob_applybtn cta_adm_call" href="tel:+918010500700">
+				<figure><img src="https://niet.co.in/assets/frontend/images/admision-call.svg" alt="icon"></figure> +91-8010-500-700
+			</a>
+			<a class="mob_applybtn" href="https://applynow.niet.co.in" target="_blank" class="cta_applynow cta_applynow">Apply Online 2026</a>
+		</div>
+							<ul class="main_link">
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/special-features-of-niet" >Special Features of NIET</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/eligibility-admission-process" >Eligibility & Admission process</a></li>
+
+									<li class="m-drop"><a target="_blank" href="https://applynow.niet.co.in/" >Admission Form</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/direct-admission" >Direct Admission</a></li>
+
+									<li class="m-drop"><a target="_blank" href="https://axisbpayments.razorpay.com/nietadmission" cta_payment>Payment Procedure</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/faqs" >FAQs</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/cancellation-refund-policy" >Cancellation & Refund Policy</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/anti-ragging-committee" >Anti Ragging</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/brochure" >Brochure</a></li>
+
+									<li class="m-drop"><a  href="https://niet.co.in/admissions/counselling-2026" >Counselling 2026</a></li>
+
+							</ul>
+		
+	</div>
+	<!--admission-end-->
+
+	<div class="mob_contact m-pop sec">
+		<div class="mob-logo">
+<figure><img src="https://niet.co.in/assets/frontend/images/mobb-logo.webp" loading="lazy" alt="icon"></figure>
+</div>
+<div class="mob-loc">
+<div class="mob-img-bdr">
+<figure><img src="https://niet.co.in/assets/frontend/images/mob-location.svg" loading="lazy" alt="icon"></figure>
+</div>
+<p>NIET, 19, Knowledge Park-II, Institutional Area, Greater Noida (UP) -201306</p>
+</div>
+<div class="mob-phn">
+<div class="mob-img-bdr">
+<figure><img src="https://niet.co.in/assets/frontend/images/mob-phone.svg" loading="lazy" alt="icon"></figure>
+</div>
+<a href="tel:+918448384611">+91-844 838 4611</a></div>
+<div class="mob-mail">
+<div class="mob-img-bdr">
+<figure><img src="https://niet.co.in/assets/frontend/images/admision-mails.svg" loading="lazy" alt="icon"></figure>
+</div>
+<a href="mailto:enquiry@niet.co.in">enquiry@niet.co.in</a></div>	</div>
+	<!--contact-end-->
+
+	<div class="mob_search m-pop sec">
+
+	</div>
+	<!--search-end-->
+
+	<div class="mob_menu m-pop sec">
+
+					<ul class="menu_mobile">
+				<li class="menu_item">
+					<a href="https://niet.co.in/">Home </a>
+				</li>
+									<li class="menu_item">
+						<a href="javascript:void(0)">About NIET <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+							<li> <a href="https://niet.co.in/about">About NIET</a></li>
+															<li><a  href="https://niet.co.in/about/advisory-board">NIET Advisory Board										</a>
+																	</li>
+															<li><a target="_blank" href="https://www.niet.co.in/assets/frontend/pdf/Organizational.pdf">Organogram										</a>
+																	</li>
+															<li><a target="_blank" href="https://niet.co.in/about/logo">Logo										</a>
+																	</li>
+													</ul>
+					</li>
+													<li class="menu_item">
+						<a href="javascript:void(0)">Management <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a  href="https://niet.co.in/management/leaders-talk">Leader's Talk										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/management/message-from-chairperson">Message from Chairperson										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/management/message-from-managing-director">Message from Managing Director										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/management/message-from-amd">Message from AMD										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/management/-message-from-director">Message from Director										</a>
+																	</li>
+													</ul>
+					</li>
+													<li class="menu_item">
+						<a href="javascript:void(0)">Why Us <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+							
+								<li><a  href="https://niet.co.in/why-us/overview">Overview										</a>
+																	</li>
+							
+								<li><a  href="https://niet.co.in/why-us/membership">Membership										</a>
+																	</li>
+							
+								<li><a  href="https://niet.co.in/why-us/awards-amp-accolades">Awards & Accolades										</a>
+																	</li>
+							
+								<li><a  href="https://niet.co.in/why-us/rankings">Ranking and Ratings										</a>
+																	</li>
+							
+								<li><a  href="javascript:void(0)">Committees																					<img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon">
+										</a>
+																			<ul class="sub_menu">
+																							<li class="menu_item"><a href="https://niet.co.in/committees/statutory-committees">Statutory Committees</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/committees/non-statutory-committees">Non Statutory Committees</a></li>
+											
+										</ul>
+																	</li>
+							
+								<li><a  href="javascript:void(0)">Student's Life																					<img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon">
+										</a>
+																			<ul class="sub_menu">
+																							<li class="menu_item"><a href="https://niet.co.in/students-life/office-of-students-welfare">Office at Student’s Welfare</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/students-life/student-clubs-societies">Student Societies & Club</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/students-life/alumni">Alumni / Alumni Registration</a></li>
+											
+										</ul>
+																	</li>
+							
+								<li><a  href="https://niet.co.in/why-us/international-alliance">International Alliances										</a>
+																	</li>
+													</ul>
+					</li>
+								<li class="menu_item">
+					<a href="#">Programs <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+					<ul class="sub_menu">
+						 <li><a href="https://niet.co.in/courses">PG Programs</a></li>						 <li><a href="https://niet.co.in/courses">UG Programs</a></li>						 <li><a href="https://niet.co.in/courses">Diploma Programs</a></li>
+					</ul>
+				</li>
+													<li class="menu_item">
+						<a href="javascript:void(0)">Admissions <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a   href="https://niet.co.in/admissions/special-features-of-niet">Special Features of NIET										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/eligibility-admission-process">Eligibility & Admission process										</a>
+																	</li>
+															<li><a target="_blank"  href="https://applynow.niet.co.in/">Admission Form										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/direct-admission">Direct Admission										</a>
+																	</li>
+															<li><a target="_blank" cta_payment href="https://axisbpayments.razorpay.com/nietadmission">Payment Procedure										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/faqs">FAQs										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/cancellation-refund-policy">Cancellation & Refund Policy										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/anti-ragging-committee">Anti Ragging										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/brochure">Brochure										</a>
+																	</li>
+															<li><a   href="https://niet.co.in/admissions/counselling-2026">Counselling 2026										</a>
+																	</li>
+													</ul>
+					</li>
+								<li class="menu_item">
+					<a href="javascript:void(0)">Academics <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+
+										<ul class="sub_menu">
+													<li><a  href="https://niet.co.in/academics/syllabus">Syllabus									</a>
+															</li>
+													<li><a  href="https://niet.co.in/academics/academic-calendar">Academic Calendar									</a>
+															</li>
+													<li><a  href="https://www.niet.co.in/examination/">Guidelines & Policies									</a>
+															</li>
+													<li><a  href="https://www.niet.co.in/departments">Departments									</a>
+															</li>
+													<li><a  href="https://niet.co.in/academics/deans">Deans									</a>
+															</li>
+													<li><a  href="https://niet.co.in/academics/process-figure">Process Figure									</a>
+															</li>
+													<li><a  href="https://niet.co.in/academics/message-from-associate-director-academics">Message from Associate Director Academics									</a>
+															</li>
+											</ul>
+				</li>
+
+
+
+
+
+								<li class="menu_item">
+					<a href="https://niet.co.in/iqac/">IQAC</a>
+				</li>
+				
+													<li class="menu_item">
+						<a href="javascript:void(0)">Infrastructure <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a  href="https://niet.co.in/infrastructure/academic-facilities">Academic Facilities										</a>
+																	</li>
+															<li><a  href="javascript:void(0)">Campus Facilities																					<img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon">
+										</a>
+																			<ul class="sub_menu">
+																							<li class="menu_item"><a href="https://niet.co.in/campus-facilities/about-hostel">Hostel Facilities</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/campus-facilities/other-facility">Other Facilities</a></li>
+											
+										</ul>
+																	</li>
+															<li><a  href="https://niet.co.in/infrastructure/energy-audit">Energy Audit										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/infrastructure/environment-audit">Environment Audit										</a>
+																	</li>
+															<li><a  href="javascript:void(0)">Sports & Health Facilities																					<img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon">
+										</a>
+																			<ul class="sub_menu">
+																							<li class="menu_item"><a href="https://niet.co.in/sports-health-facilities/sports">Sports Facilities</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/sports-health-facilities/counselling">Counselling</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/sports-health-facilities/medical-room">Medical Room</a></li>
+											
+										</ul>
+																	</li>
+															<li><a  href="https://niet.co.in/infrastructure/green-audit">Green Audit										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/infrastructure/sustainability-metrics-dashboard-1">Sustainability Metrics Dashboard										</a>
+																	</li>
+													</ul>
+					</li>
+				
+													<li class="menu_item">
+						<a href="javascript:void(0)">Innovation Labs <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a  href="https://www.niet.co.in/innovation-labs">Overview										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/innovation-labs/current-facilities">Current Facilities										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/innovation-labs/gallery">Gallery										</a>
+																	</li>
+													</ul>
+					</li>
+				
+													<li class="menu_item">
+						<a href="javascript:void(0)">Placement <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a  href="https://niet.co.in/placement/overview">Overview										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/placement-records">Placement Records										</a>
+																	</li>
+															<li><a target="_blank" href="https://www.niet.co.in/uploads/images/6893314c4c5a81754476876.pdf">Placement Policy										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/placement-news-activities">Placement News & Activities										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/placement-testimonials">Placements Testimonials										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/internship">Internship										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Our Team										</a>
+																	</li>
+													</ul>
+					</li>
+																	<li class="menu_item">
+						<a href="javascript:void(0)">Examination <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a target="_blank" href="https://niet.co.in/placement/our-team-1">Result, Download admit Card, Academic Registration & Exam Enrollment										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Question Paper (Previous year) Regular/COP										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Circular										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Course code										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Branch Code										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Subject Code										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Question Paper Structures										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/placement/our-team-1">Ordinance										</a>
+																	</li>
+													</ul>
+					</li>
+																	<li class="menu_item">
+						<a href="javascript:void(0)">Research <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+															<li><a  href="https://niet.co.in/research/overview">Overview										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/research/areas-of-research">Areas of Research										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/research/journals">Journals@NIET										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/research/patents">Patents										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/research/publications">Publications										</a>
+																	</li>
+															<li><a  href="https://niet.co.in/research/research-projects">Research Projects										</a>
+																	</li>
+															<li><a  href="javascript:void(0)">Conference@NIET																					<img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon">
+										</a>
+																			<ul class="sub_menu">
+																							<li class="menu_item"><a href="https://niet.co.in/conference/icaai5gi2024-09-10-aug-2024">ICAAI5GI2024 (09-10 Aug 2024)</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/nisme-2k24">NISME 2K24</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/eai-sus-dev-2023">EAI SUS-DEV 2023</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/icbacst">ICBACST</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/icbacst-2">ICBACST-2</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/ieee-conference-2024">IEEE Conference 2024</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/ieee-conference-2025-1">IEEE Conference 2025</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/biotrendz-2025">BioTrendz 2025</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/ieee-conference-2026">IEEE Conference 2026</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/somcon-2026">SomCon 2026</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/icammts-2026">ICAMMTS 2026</a></li>
+																							<li class="menu_item"><a href="https://niet.co.in/conference/ieee-conference-2027">IEEE Conference 2027</a></li>
+											
+										</ul>
+																	</li>
+															<li><a  href="https://niet.co.in/research/open-educational-resources">Open Educational Resources										</a>
+																	</li>
+							
+						</ul>
+					</li>
+					<li class="menu_item">
+						<a href="javascript:void(0)">Happenings <img src="https://niet.co.in/assets/frontend/images/mobile-arrow.svg" loading="lazy" alt="icon"></a>
+						<ul class="sub_menu">
+							<li>
+								<a href="https://niet.co.in/happenings/events">Events</a>
+							</li>
+							<li>
+								<a href="https://niet.co.in/happenings/news">News</a>
+							</li>
+							<li>
+								<a href="https://niet.co.in/happenings/workshop-and-activity">Workshop and Activity</a>
+							</li>
+						</ul>
+					</li>
+				
+
+
+			</ul>
+			<ul class="bottom_link">
+				<!-- <a href="https://niet.co.in/happenings">Happenings</a> -->
+				<a href="https://cge.niet.co.in/" target="_blank">Center for Global Engagement</a>
+				<a href="https://niet.co.in/careers">Careers</a>
+				<a href="https://niet.co.in/contact-us">Contact</a>
+				<a href="https://niet.co.in/why-us/students-life/alumni">Alumni</a>
+				<a href="https://niet.co.in/testimonials">Testimonials</a>
+				<a href="https://niet.co.in/blog">Blog</a>
+				<a href="https://niet.co.in/quick-links/edit-niet">EDIT @NIET</a>
+				<a href="https://niet.co.in/quick-links/iic-niet">IIC@NIET</a>
+				<a href="https://niet.co.in/entrepreneurial-cell">Entrepreneurial Cell</a>
+				<a href="https://niet.co.in/happenings/gallery">Gallery</a>
+				<a href="https://niet.co.in/happenings/print-ads">Print Ads</a>
+			</ul>
+		
+
+
+	</div>
+	<!--menu-end-->
+</section>
+</section>
+<!--Main Content-->
+
+
+<style>
+	/* .error {
+		border: 2px solid red !important;
+	} */
+
+    input.error {
+    border: 2px solid red !important;
+}
+    .error {
+    border: none !important;
+}
+</style>
+<script>
+	var ENDPOINT = 'https://niet.co.in/';
+</script>
+<script src="https://niet.co.in/assets/frontend/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="https://niet.co.in/assets/frontend/js/jquery.bcSwipe.js"></script> -->
+<script src="https://niet.co.in/assets/frontend/js/lightbox.min.js"></script>
+<script type='text/javascript' src='https://niet.co.in/assets/frontend/custom/js/custom.js'></script>
+<script src="https://niet.co.in/assets/frontend/js/lightbox-plus-jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.touchswipe/1.6.19/jquery.touchSwipe.min.js"></script>
+<script src="https://niet.co.in/assets/frontend/js/owl.carousel.min.js"></script>
+<script src="https://niet.co.in/assets/frontend/js/aos.js"></script>
+<script src="https://niet.co.in/assets/frontend/js/jquery-rbox.js"></script>
+<script src="https://niet.co.in/assets/frontend/js/main.js"></script>
+<script src="https://niet.co.in/niet_custom/js/menu-parent-submenu.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.5/jquery.validate.min.js"></script>
+<!-- <script src="https://niet.co.in/assets/frontend/js/fancybox.min.js"></script> -->
+<script>
+	$(document).ready(function() {
+
+		var form = $("form#complaintForm");
+
+		form.validate({
+			rules: {
+				complaint_name: {
+					required: true
+				},
+				victim_name: {
+					required: true
+				},
+				email: {
+					required: true,
+					email: true
+				},
+				mobile_no: {
+					required: true,
+					digits: true,
+					maxlength: 10
+				},
+				branch: {
+					required: true
+				},
+				semester: {
+					required: true
+				},
+				roll_no: {
+					required: true
+				},
+				details: {
+					required: true
+				}
+
+			},
+			messages: {
+				complaint_name: "Please enter the complaint name",
+				victim_name: "Please enter the victim name",
+				email: "Please enter a valid email address",
+				mobile_no: {
+					required: "Please enter a mobile number",
+					digits: "Please enter only digits",
+					maxlength: "Mobile number cannot exceed 10 digits"
+				},
+				branch: "Please enter the branch",
+				semester: "Please enter the semester",
+				roll_no: "Please enter the roll number",
+				details: "Please provide the ragging details"
+			},
+			errorPlacement: function(error, element) {
+				error.appendTo(element.closest(".input_custom"));
+			},
+			submitHandler: function(form) {
+				form.submit();
+			}
+		});
+	});
+</script>
+
+<!-- font increase decrease and speaker option start from here-->
+
+
+<style>
+/* Floating RHS button container */
+#rhsButtons {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 9999;
+}
+
+/* Floating button style */
+.rhs-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: #333;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.rhs-btn:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+
+.rhs-btn:active {
+    transform: scale(0.95);
+}
+
+/* Optional: Tooltip on hover for clarity */
+.rhs-btn[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    right: 60px;
+    background: #333;
+    color: #fff;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+</style>
+
+<!-- RHS Floating Buttons -->
+<div id="rhsButtons">
+    <button class="rhs-btn" onclick="adjustAllFonts(2)" title="Increase Font">A+</button>
+    <button class="rhs-btn" onclick="adjustAllFonts(-2)" title="Decrease Font">A-</button>
+    <button class="rhs-btn" onclick="resetAllFonts()" title="Reset Font">A</button>
+    <button class="rhs-btn" id="toggleSpeakBtn" onclick="toggleHoverSpeak(this)" title="Toggle Hover Speak">🔇</button>
+</div>
+
+<style>
+/* Highlight style while speaking */
+.speaking-highlight {
+    background-color: rgba(233 55 74 / 27%);
+    transition: background-color 0.3s ease;
+}
+
+/* Toast notification style */
+#speechToast {
+    visibility: hidden;
+    min-width: 180px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 10px;
+    position: fixed;
+    z-index: 9999;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.4s, visibility 0.4s;
+}
+
+#speechToast.show {
+    visibility: visible;
+    opacity: 0.9;
+}
+</style>
+
+<div id="speechToast">🔊 Speaking...</div>
+
+<script>
+let originalSizes = new Map();
+let fontChange = 0;
+let synth = window.speechSynthesis;
+let hoverSpeakEnabled = false; // toggle state
+let currentHighlightedEl = null; // track highlighted element
+
+// Clamp function
+function clamp(value, min, max) {
+    return Math.max(min, Math.min(max, value));
+}
+
+// Apply font change difference
+function applyFontChangeDifference(difference) {
+    document.querySelectorAll('body, p, h1, h2, h3, h4, h5, h6, li, span, a').forEach(el => {
+        const style = window.getComputedStyle(el);
+        const currentSize = parseFloat(style.fontSize);
+
+        if (!originalSizes.has(el)) {
+            originalSizes.set(el, currentSize);
+        }
+
+        const originalSize = originalSizes.get(el);
+        const newSize = clamp(originalSize + difference, 8, 64);
+        el.style.fontSize = newSize + 'px';
+    });
+}
+
+// Adjust fonts
+function adjustAllFonts(change) {
+    fontChange += change;
+    requestAnimationFrame(() => applyFontChangeDifference(fontChange));
+}
+
+// Reset fonts
+function resetAllFonts() {
+    document.querySelectorAll('body, p, h1, h2, h3, h4, h5, h6, li, span, a').forEach(el => {
+        if (originalSizes.has(el)) {
+            el.style.fontSize = originalSizes.get(el) + 'px';
+        } else {
+            el.style.fontSize = '';
+        }
+    });
+    fontChange = 0;
+}
+
+// Toast control
+function showToast(message) {
+    const toast = document.getElementById('speechToast');
+    toast.innerText = message;
+    toast.classList.add('show');
+    setTimeout(() => {
+        toast.classList.remove('show');
+    }, 1200);
+}
+
+// Toggle hover speak
+function toggleHoverSpeak(button) {
+    hoverSpeakEnabled = !hoverSpeakEnabled;
+    button.innerText = hoverSpeakEnabled ? "🔊" : "🔇";
+    if (!hoverSpeakEnabled && synth.speaking) {
+        synth.cancel();
+    }
+    if (!hoverSpeakEnabled && currentHighlightedEl) {
+        currentHighlightedEl.classList.remove('speaking-highlight');
+        currentHighlightedEl = null;
+    }
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    // Capture original font sizes
+    document.querySelectorAll('body, p, h1, h2, h3, h4, h5, h6, li, span, a').forEach(el => {
+        const style = window.getComputedStyle(el);
+        const currentSize = parseFloat(style.fontSize);
+        originalSizes.set(el, currentSize);
+    });
+
+    // Hover-to-speak setup
+    document.body.addEventListener('mouseover', function (e) {
+        if (!hoverSpeakEnabled) return;
+
+        let target = e.target;
+        if (target && target.innerText && target.innerText.trim().length > 0) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            const utter = new SpeechSynthesisUtterance(target.innerText.trim());
+            synth.speak(utter);
+
+            // Toast
+            showToast("🔊 Speaking...");
+
+            // Highlight
+            if (currentHighlightedEl) {
+                currentHighlightedEl.classList.remove('speaking-highlight');
+            }
+            target.classList.add('speaking-highlight');
+            currentHighlightedEl = target;
+
+            // Remove highlight when done speaking
+            utter.onend = () => {
+                if (currentHighlightedEl) {
+                    currentHighlightedEl.classList.remove('speaking-highlight');
+                    currentHighlightedEl = null;
+                }
+            };
+        }
+    });
+
+    document.body.addEventListener('mouseout', function () {
+        if (hoverSpeakEnabled && synth.speaking) {
+            synth.cancel();
+        }
+        if (currentHighlightedEl) {
+            currentHighlightedEl.classList.remove('speaking-highlight');
+            currentHighlightedEl = null;
+        }
+    });
+});
+</script>
+
+
+
+
+
+
+<!--Chatbot-->
+<!-----------------------------UNCOMMENT CHATBOAT WHEN WEBSITE GO LIVE--------------------------------->
+
+<iframe style="bottom: 15px; right: 10px;" id="lsq-chatbot" allow="autoplay" src="https://botweb.converse.leadsquared.com/?botId=1381&tenantId=59023&type=WEB&channelId=d7b14683-58e5-423e-a6a4-9a8a60d4237d"></iframe>
+<style>
+      #lsq-chatbot {
+        position: fixed;
+        z-index: 99999;
+        border: none;
+      }
+      .chatbot-opened {
+        height: min(70vh, 586px) !important;
+      }
+      @media only screen and (max-width: 768px) {
+        .chatbot-opened {
+          position: fixed;
+          height: 100% !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          bottom: 0 !important;
+          right: 0 !important;
+          left: 0 !important;
+          top: 0 !important;
+        }
+      }
+    </style>
+    <script
+      type="text/javascript"
+      src="https://lsqbot.converse.leadsquared.com/bot-script.js"
+    ></script>
+</body>
+
+</html>

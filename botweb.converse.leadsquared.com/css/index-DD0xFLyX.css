@@ -1,0 +1,188 @@
+:root {
+    --primary: #006fd6;
+    --dark-primary: #003b70;
+    --rgb-primary: 0, 111, 214;
+    --text-color: #ffffff;
+    --bot-height: calc(100vh - 60px);
+    --bot-width: 370px;
+    --bot-bottom: 0;
+    --current-color: var(--primary);
+    --rgb-current-color: 0, 111, 214
+}
+
+.conversation ul li.bot-response {
+    margin-right: auto;
+    margin-left: 0;
+    word-break: break-word
+}
+
+.conversation ul li.user-response {
+    word-break: break-word
+}
+
+.conversation ul li .bot-response {
+    padding: 6px 12px;
+    border-radius: 0 6px 6px;
+    background: #f2f2f2;
+    color: #454f5b;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px;
+    max-width: 280px;
+    overflow-x: auto
+}
+
+.conversation ul li .bot-response .response-section {
+    padding: 10px
+}
+
+.conversation ul li .bot-response .response-section .title {
+    font-weight: 700;
+    padding-bottom: 5px
+}
+
+.conversation ul li .bot-response .response-section .response-list .item {
+    padding: 8px;
+    border: 1px solid white;
+    width: 100%
+}
+
+.conversation ul li .bot-response .response-section .response-list .item:not(:first-child) {
+    border-top: 0
+}
+
+.conversation ul li .bot-response ol,
+.conversation ul li .bot-response ul,
+.conversation ul li .bot-response menu {
+    margin: 0;
+    padding: revert !important;
+    white-space: normal
+}
+
+.conversation ul li .bot-response ol,
+.conversation ul li .bot-response menu {
+    list-style: auto !important
+}
+
+.conversation ul li .bot-response>* {
+    width: 100%
+}
+
+.conversation ul li .user-response {
+    padding: 6px 12px;
+    border-radius: 6px 0 6px 6px;
+    border: 1px solid var(--primary);
+    background: var(--primary);
+    color: var(--text-color);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px
+}
+
+#loader {
+    margin: auto;
+    width: var(--loader-dot-width, 6px);
+    height: var(--loader-dot-width, 6px);
+    aspect-ratio: 1;
+    position: relative
+}
+
+#loader-before,
+#loader-after {
+    width: var(--loader-dot-width, 6px);
+    height: var(--loader-dot-width, 6px);
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%
+}
+
+#loader-before {
+    z-index: 5;
+    -webkit-box-shadow: var(--loader-translate-left-by, -12px) 0 var(--loader-before-boxshadow, #99c5ef);
+    box-shadow: var(--loader-translate-left-by, -12px) 0 var(--loader-before-boxshadow, #99c5ef);
+    background: var(--loader-before-background, #116fd6);
+    -webkit-animation: l8-1 var(--loader-duration, .5s) infinite linear;
+    animation: l8-1 var(--loader-duration, .5s) infinite linear
+}
+
+#loader-after {
+    z-index: 1;
+    -webkit-transform: translateX(var(--loader-translate-right-by, 12px));
+    transform: translate(var(--loader-translate-right-by, 12px));
+    background: var(--loader-after-background, #012240);
+    -webkit-animation: l8-2 var(--loader-duration, .5s) infinite linear;
+    animation: l8-2 var(--loader-duration, .5s) infinite linear
+}
+
+@-webkit-keyframes l8-1 {
+    to {
+        -webkit-transform: translateX(var(--loader-translate-right-by, 12px));
+        transform: translate(var(--loader-translate-right-by, 12px))
+    }
+}
+
+@keyframes l8-1 {
+    to {
+        -webkit-transform: translateX(var(--loader-translate-right-by, 12px));
+        transform: translate(var(--loader-translate-right-by, 12px))
+    }
+}
+
+@-webkit-keyframes l8-2 {
+    to {
+        -webkit-transform: translateX(var(--loader-translate-left-by, -12px));
+        transform: translate(var(--loader-translate-left-by, -12px))
+    }
+}
+
+@keyframes l8-2 {
+    to {
+        -webkit-transform: translateX(var(--loader-translate-left-by, -12px));
+        transform: translate(var(--loader-translate-left-by, -12px))
+    }
+}
+
+@-webkit-keyframes cardAppear {
+    0% {
+        opacity: 0;
+        -webkit-transform: translateX(100px);
+        transform: translate(100px)
+    }
+    to {
+        opacity: 1;
+        -webkit-transform: translateX(0);
+        transform: translate(0)
+    }
+}
+
+@keyframes cardAppear {
+    0% {
+        opacity: 0;
+        -webkit-transform: translateX(100px);
+        transform: translate(100px)
+    }
+    to {
+        opacity: 1;
+        -webkit-transform: translateX(0);
+        transform: translate(0)
+    }
+}
+
+@-webkit-keyframes cardFadeOut {
+    0% {
+        opacity: 1
+    }
+    to {
+        opacity: 0
+    }
+}
+
+@keyframes cardFadeOut {
+    0% {
+        opacity: 1
+    }
+    to {
+        opacity: 0
+    }
+}

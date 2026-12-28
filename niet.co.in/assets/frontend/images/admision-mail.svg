@@ -1,0 +1,20 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15 12" width="15" height="12">
+	<title>admision-mail-svg</title>
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m0 0h14.85v11.67h-14.85z"/>
+		</clipPath>
+	</defs>
+	<style>
+		.s0 { fill: #cf1427 } 
+	</style>
+	<g id="Group_116">
+		<g id="Clip-Path: Group_115" clip-path="url(#cp1)">
+			<g id="Group_115">
+				<g id="Group_114">
+					<path id="Path_283" fill-rule="evenodd" class="s0" d="m14 0.1q0.2 0.1 0.4 0.3 0.2 0.2 0.3 0.5 0.1 0.2 0.1 0.5v8.9q0 0.2-0.1 0.5-0.1 0.3-0.3 0.5-0.2 0.2-0.4 0.3-0.3 0.1-0.6 0.1h-12q-0.3 0-0.5-0.1-0.3-0.1-0.5-0.3-0.2-0.2-0.3-0.5-0.1-0.3-0.1-0.5v-8.9q0-0.3 0.1-0.5 0.1-0.3 0.3-0.5 0.2-0.2 0.5-0.3 0.2-0.1 0.5-0.1h12q0.3 0 0.6 0.1zm-0.7 1.5l-5.9 3.9-5.8-3.9v1.4l5.8 3.9 5.9-3.9z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
